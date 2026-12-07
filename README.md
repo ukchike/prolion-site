@@ -1,11 +1,24 @@
 # Prolion Ltd — Website
 
-A single-page static marketing site (one `index.html`, no build step, no dependencies).
+A static marketing site: a homepage plus one page per product. No framework and no dependencies.
 Fonts load from Google Fonts; the favicon is inline. It is ready to deploy to Vercel as-is.
 
 ## Files
-- `index.html` — the website (this is all that's strictly required)
-- `vercel.json` — optional config: clean URLs + basic security headers
+- `index.html` — homepage
+- `products/*.html` — one page per product (served at `/products/credotax`, `/products/prixum`, `/products/finance-flow`, `/products/bankbalance`)
+- `assets/site.css`, `assets/site.js` — the shared design system and animations
+- `assets/shots/` — product screenshots (WebP)
+- `tools/build.py` — generates every HTML page from shared templates
+- `vercel.json` — clean URLs + basic security headers
+
+## Editing pages
+The HTML files are generated, so edit `tools/build.py` (copy, links, products) and then run:
+
+```bash
+python3 tools/build.py
+```
+
+Commit both the script and the regenerated HTML. There is still no build step on Vercel.
 
 ---
 
