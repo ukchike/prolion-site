@@ -77,11 +77,11 @@ def soc_links(tag=None):
     return "".join(out)
 
 MARK = ('<svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mkg{k}" x1="0" y1="0" x2="1" y2="1">'
-        '<stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs>'
+        '<stop offset="0" stop-color="#C4553A"/><stop offset="1" stop-color="#D9A04A"/></linearGradient></defs>'
         '<rect width="40" height="40" rx="11" fill="{bg}"/><path d="M12 30V10h9.2c4.6 0 7.4 2.7 7.4 6.6 0 4-2.9 6.7-7.5 6.7H17v6.7z" fill="url(#mkg{k})"/>'
         '<path d="M17 18.9h3.6c1.7 0 2.6-.9 2.6-2.3s-.9-2.2-2.6-2.2H17z" fill="{bg}"/><circle cx="29" cy="29" r="3" fill="url(#mkg{k})"/></svg>')
 
-FAVICON = ("data:image/svg+xml," + re.sub(r"\s+", " ", MARK.format(bg="#0E1222", k="f").replace('class="mk" ', 'xmlns="http://www.w3.org/2000/svg" '))
+FAVICON = ("data:image/svg+xml," + re.sub(r"\s+", " ", MARK.format(bg="#1C2A22", k="f").replace('class="mk" ', 'xmlns="http://www.w3.org/2000/svg" '))
            ).replace("#", "%23").replace('"', "'").replace("<", "%3C").replace(">", "%3E").replace(" ", "%20")
 
 PRODUCTS = {
@@ -113,7 +113,7 @@ def head(title, desc, path, extra=""):
 <title>{title}</title>
 <meta name="description" content="{desc}" />
 <link rel="canonical" href="{path}" />
-<meta name="theme-color" content="#0A0D1A" />
+<meta name="theme-color" content="#111B16" />
 <meta property="og:title" content="{title}" />
 <meta property="og:description" content="{desc}" />
 <meta property="og:type" content="website" />
@@ -128,7 +128,7 @@ def head(title, desc, path, extra=""):
 <link rel="icon" href="{FAVICON}" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=Instrument+Sans:ital,wght@0,400..700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/site.css" />{extra}
 <script src="/assets/site.js" defer></script>
 </head>
@@ -144,7 +144,7 @@ def header(current=None):
     links = nl("/#services", "Services", "services") + nl("/#method", "Method", "method") + nl("/#products", "Products", "products") + nl("/#founder", "Founder", "founder")
     return f'''<header class="hdr" id="top">
   <nav class="nav wrap" id="nav" aria-label="Main">
-    <a class="brand" href="/" aria-label="Prolion Ltd home">{MARK.format(bg="#0E1222", k="h")}<span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
+    <a class="brand" href="/" aria-label="Prolion Ltd home">{MARK.format(bg="#1C2A22", k="h")}<span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
     <div class="nlinks">{links}</div>
     <div class="ncta">{soc_icons("iconl")}<a href="/#contact" class="btn btn-sig">Request a consultation</a>
       <button class="tgl" id="tgl" aria-label="Open menu" aria-expanded="false" aria-controls="mob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -161,7 +161,7 @@ def footer():
 <footer class="ft"><div class="wrap">
   <div class="ftgrid">
     <div>
-      <a class="brand" href="/" aria-label="Prolion Ltd home">{MARK.format(bg="#1B2142", k="f2")}<span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
+      <a class="brand" href="/" aria-label="Prolion Ltd home">{MARK.format(bg="#22332A", k="f2")}<span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
       <p class="ftabout">Finance, tax, data and technology for Nigerian businesses, and the software we build to run them.</p>
       <div class="ftsoc">{soc_icons("")}</div>
     </div>
@@ -186,10 +186,10 @@ def bb_screen(anim=True):
   <div class="bb-tot"><small>Total · NGN</small><b>₦4,862,310.55</b><span>Across 4 naira accounts</span></div>
   <div class="bb-cur"><div><small>USD</small><b>$2,140.00</b></div><div><small>GBP</small><b>£380.25</b></div></div>
   <div class="bb-l">Accounts</div>
-  <div class="bb-acc"><i style="background:#4A5CFF">B1</i><div><b>Bank one · Current</b><small>••4821 · from alert</small></div><em>₦2,915,400.00</em></div>
-  <div class="bb-acc"><i style="background:#FF5A36">B2</i><div><b>Bank two · Savings</b><small>••0937 · from alert</small></div><em>₦1,402,910.55</em></div>
-  <div class="bb-acc"><i style="background:#0C9E7C">B2</i><div><b>Bank two · Domiciliary</b><small>••5530 · USD</small></div><em>$2,140.00</em></div>
-  <div class="bb-acc"><i style="background:#1B2142">B3</i><div><b>Bank three · Current</b><small>••7714 · from alert</small></div><em>₦544,000.00</em></div>
+  <div class="bb-acc"><i style="background:#3F6274">B1</i><div><b>Bank one · Current</b><small>••4821 · from alert</small></div><em>₦2,915,400.00</em></div>
+  <div class="bb-acc"><i style="background:#C4553A">B2</i><div><b>Bank two · Savings</b><small>••0937 · from alert</small></div><em>₦1,402,910.55</em></div>
+  <div class="bb-acc"><i style="background:#4F7D57">B2</i><div><b>Bank two · Domiciliary</b><small>••5530 · USD</small></div><em>$2,140.00</em></div>
+  <div class="bb-acc"><i style="background:#22332A">B3</i><div><b>Bank three · Current</b><small>••7714 · from alert</small></div><em>₦544,000.00</em></div>
   <div class="bb-alert"><i>⚡</i><span>New alert read: Bank one ••4821, balance updated.</span></div>
 </div>'''
 
@@ -318,8 +318,8 @@ def home():
         <div class="dash-h"><span>Client dashboard · sample</span><span class="live">Reconciled</span></div>
         <div class="kpis"><div class="kpi"><span>Revenue · YTD</span><b>₦48.2m</b><i>▲ 12.4%</i></div><div class="kpi"><span>Net margin</span><b>18.6%</b><i>▲ 2.1 pts</i></div><div class="kpi"><span>Tax provision</span><b>₦3.1m</b><i>On schedule</i></div></div>
         <div class="chart"><svg viewBox="0 0 400 150" preserveAspectRatio="none">
-          <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
-          <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5A36" stop-opacity=".35"/><stop offset="1" stop-color="#FF5A36" stop-opacity="0"/></linearGradient></defs>
+          <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#C4553A"/><stop offset="1" stop-color="#D9A04A"/></linearGradient>
+          <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4553A" stop-opacity=".35"/><stop offset="1" stop-color="#C4553A" stop-opacity="0"/></linearGradient></defs>
           <path class="gl" d="M0 30H400M0 70H400M0 110H400"/>
           <path class="ar" d="M0 120 C40 112 60 118 90 100 S150 92 180 80 S240 86 270 62 S340 40 400 22 V150 H0Z"/>
           <path class="ln2" d="M0 128 C50 124 90 120 140 114 S230 104 280 96 S360 86 400 80"/>
@@ -508,7 +508,7 @@ def bankbalance():
     html = head("BankBalance — every bank balance on one screen · Prolion Ltd",
                 "BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage.", "/products/bankbalance")
     html += header("products")
-    html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#19C39A,#FFB547);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
+    html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#6E9B74,#D9A04A);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
         "BankBalance reads the alerts your banks already send and keeps a running balance for every account, totalled by currency, without ever asking for a bank login, PIN or OTP.",
         '<a href="https://github.com/ukchike/Bankbalance/releases/latest/download/bankbalance-release.apk" class="btn btn-sig" rel="noopener">Download early build (APK) <span class="arr">↓</span></a><a href="#how" class="btn btn-ghost">How it works</a><p class="dl-note">Android 8+ early-access build, about 11 MB · In development, so expect changes · <a href="/#contact">Get notified at launch</a></p>',
         f'<div style="text-align:center"><div class="phone solo"><div class="scr" data-cycle="3400"><img class="on" src="/assets/shots/bb-dashboard.webp" alt="BankBalance dashboard screen" width="450" height="1000"><img src="/assets/shots/bb-accounts.webp" alt="BankBalance accounts screen" width="450" height="1000"><img src="/assets/shots/bb-transactions.webp" alt="BankBalance transactions screen" width="450" height="1000"><img src="/assets/shots/bb-dashboard-dark.webp" alt="BankBalance dark-mode dashboard screen" width="450" height="1000"></div></div><span class="preview-tag">Development build · sample data · screens may change</span></div>')
