@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>BankBalance — every bank balance on one screen · Prolion Ltd</title>
-<meta name="description" content="BankBalance by Prolion Ltd: an Android app that reads your bank alerts and totals balances by currency across every account you hold. No bank logins collected." />
+<meta name="description" content="BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage." />
 <link rel="canonical" href="/products/bankbalance" />
+<meta name="theme-color" content="#0A0D1A" />
 <meta property="og:title" content="BankBalance — every bank balance on one screen · Prolion Ltd" />
-<meta property="og:description" content="BankBalance by Prolion Ltd: an Android app that reads your bank alerts and totals balances by currency across every account you hold. No bank logins collected." />
+<meta property="og:description" content="BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Prolion Ltd" />
 <meta property="og:image" content="/og-image.png" />
@@ -15,206 +16,82 @@
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="BankBalance — every bank balance on one screen · Prolion Ltd" />
-<meta name="twitter:description" content="BankBalance by Prolion Ltd: an Android app that reads your bank alerts and totals balances by currency across every account you hold. No bank logins collected." />
+<meta name="twitter:description" content="BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage." />
 <meta name="twitter:image" content="/og-image.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='9'%20fill='%230B1F18'/%3E%3Cpath%20d='M13%2028V12h7.2c3.4%200%205.6%202%205.6%205.1%200%203.2-2.2%205.2-5.7%205.2H17.4V28H13Z'%20fill='%23D4AC5C'/%3E%3Cpath%20d='M17.4%2018.7h2.4c1.2%200%201.9-.6%201.9-1.6%200-1-.7-1.6-1.9-1.6h-2.4v3.2Z'%20fill='%230B1F18'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20aria-hidden='true'%3E%3Cdefs%3E%3ClinearGradient%20id='mkgf'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FF5A36'/%3E%3Cstop%20offset='1'%20stop-color='%23FFB547'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='40'%20height='40'%20rx='11'%20fill='%230E1222'/%3E%3Cpath%20d='M12%2030V10h9.2c4.6%200%207.4%202.7%207.4%206.6%200%204-2.9%206.7-7.5%206.7H17v6.7z'%20fill='url(%23mkgf)'/%3E%3Cpath%20d='M17%2018.9h3.6c1.7%200%202.6-.9%202.6-2.3s-.9-2.2-2.6-2.2H17z'%20fill='%230E1222'/%3E%3Ccircle%20cx='29'%20cy='29'%20r='3'%20fill='url(%23mkgf)'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/site.css" />
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to content</a>
+<div class="prog" aria-hidden="true"></div>
 <header class="hdr" id="top">
-  <nav class="nav wrap" id="nav">
-    <a class="brand" href="/" aria-label="Prolion Ltd home">
-      <svg class="mk" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="8" fill="#0B1F18"/><rect x="1.5" y="1.5" width="37" height="37" rx="7.5" stroke="#B08A3E" stroke-opacity="0.55"/><path d="M13 28V12h7.2c3.4 0 5.6 2 5.6 5.1 0 3.2-2.2 5.2-5.7 5.2H17.4V28H13Z" fill="#D4AC5C"/><path d="M17.4 18.7h2.4c1.2 0 1.9-.6 1.9-1.6 0-1-.7-1.6-1.9-1.6h-2.4v3.2Z" fill="#0B1F18"/></svg>
-      <span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span>
-    </a>
-    <div class="nlinks">
-      <a href="/#services">Services</a><a href="/#method">Method</a><a href="/#software" aria-current="page">Products</a><a href="/#founder">Founder</a>
-    </div>
-    <div class="ncta">
-      <a class="iconl" href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18.5H8.34V9.5zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5V13.6c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39V18.5h2.54z"/></svg></a>
-      <a class="iconl" href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="X (Twitter) (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a>
-      <a class="iconl" href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.25 8.24-8.25zm-3.06 4.4c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82 0 1.07.78 2.11.89 2.25.11.14 1.54 2.35 3.73 3.3.52.22.93.36 1.25.46.52.17 1 .14 1.37.09.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38-.13-.01-.27-.01-.42-.01z"/></svg></a>
-      <a class="iconl" href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-      <a href="/#contact" class="btn btn-gold">Request a consultation</a>
-      <button class="tgl" id="tgl" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="nav wrap" id="nav" aria-label="Main">
+    <a class="brand" href="/" aria-label="Prolion Ltd home"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mkgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="#0E1222"/><path d="M12 30V10h9.2c4.6 0 7.4 2.7 7.4 6.6 0 4-2.9 6.7-7.5 6.7H17v6.7z" fill="url(#mkgh)"/><path d="M17 18.9h3.6c1.7 0 2.6-.9 2.6-2.3s-.9-2.2-2.6-2.2H17z" fill="#0E1222"/><circle cx="29" cy="29" r="3" fill="url(#mkgh)"/></svg><span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
+    <div class="nlinks"><a href="/#services">Services</a><a href="/#method">Method</a><a href="/#products" aria-current="page">Products</a><a href="/#founder">Founder</a></div>
+    <div class="ncta"><a class="iconl" href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67v9h2.67v-9zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5v-4.9c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39v4.37h2.54z"/></svg></a><a class="iconl" href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a><a class="iconl" href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm0 1.67a8.25 8.25 0 0 1 8.25 8.24c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24zM8.98 7.07c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82s.78 2.11.89 2.25c.11.14 1.54 2.35 3.73 3.3 1.82.79 2.2.63 2.62.59.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38h-.42z"/></svg></a><a class="iconl" href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a><a href="/#contact" class="btn btn-sig">Request a consultation</a>
+      <button class="tgl" id="tgl" aria-label="Open menu" aria-expanded="false" aria-controls="mob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </nav>
-  <div class="mobile" id="mob"><div class="wrap">
-    <a href="/#services">Services</a><a href="/#method">Method</a><a href="/#software" aria-current="page">Products</a><a href="/#founder">Founder</a>
-    <a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a>
-    <a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">X · @uk_chike ↗</a>
-    <a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">WhatsApp · +234 806 068 0927 ↗</a>
-    <a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a>
-    <a href="/#contact" class="btn btn-gold">Request a consultation</a>
-  </div></div>
+  <div class="mobile" id="mob"><div class="wrap"><a href="/#services">Services</a><a href="/#method">Method</a><a href="/#products" aria-current="page">Products</a><a href="/#founder">Founder</a><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer">X · @uk_chike ↗</a><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer">WhatsApp · +234 806 068 0927 ↗</a><a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a><a href="/#contact" class="btn btn-sig">Request a consultation</a></div></div>
 </header>
-
-<!-- ═══ PRODUCT HERO ═══ -->
-<section class="hero p-hero">
+<main id="main">
+<section class="hero p-hero dark"><div class="grid-bg"></div><div class="glow"></div><div class="glow b"></div>
   <div class="wrap hgrid">
-    <div>
-      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Prolion</a><span>/</span><a href="/#software">Products</a><span>/</span><span aria-current="page">BankBalance</span></nav>
-      <div class="p-id"><span class="g bankbal">Bb</span><span class="stat build">Android · In build</span></div>
-      <h1>Every bank balance, <em>on one screen.</em></h1>
-      <p class="lead">An Android app that reads your bank alerts and totals your balances by currency across every account you hold, without asking for bank logins, PINs or OTPs.</p>
-      <div class="hact">
-        <a href="/#contact" class="btn btn-gold">Get notified at launch <span class="arr">→</span></a>
-        <a href="#features" class="btn btn-line-dk">See what it does</a>
-      </div>
+    <div class="hero-in">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Prolion</a><span>/</span><a href="/#products">Products</a><span>/</span><span aria-current="page">BankBalance</span></nav>
+      <div class="p-id"><span class="g g-bankbal">Bb</span><span class="stat build">Android · In development</span></div>
+      <h1>Every bank balance, <span style="background:linear-gradient(120deg,#19C39A,#FFB547);-webkit-background-clip:text;background-clip:text;color:transparent">on one screen.</span></h1>
+      <p class="lead">BankBalance reads the alerts your banks already send and keeps a running balance for every account, totalled by currency, without ever asking for a bank login, PIN or OTP.</p>
+      <div class="hact"><a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#how" class="btn btn-ghost">How it works</a></div>
     </div>
-    <div class="journal spec posted">
-      <div class="j-head"><span class="jt">Spec sheet · BankBalance</span><span class="jd"></span></div>
-      <div class="j-body">
-        <div class="j-line"><span class="acct">Platform</span><span class="v">Android</span></div>
-        <div class="j-line"><span class="acct">Status</span><span class="v">In build</span></div>
-        <div class="j-line"><span class="acct">Currencies</span><span class="v">Naira & foreign</span></div>
-        <div class="j-line"><span class="acct">Storage</span><span class="v">Local-first, on device</span></div>
-      </div>
-      <div class="j-total"><span class="bl">Built by Prolion Ltd</span><span class="bv"><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>Lagos</span></div>
-      <div class="j-foot">Designed for how Nigerian businesses actually work.</div>
-    </div>
+    <div class="hero-in"><div style="text-align:center"><div class="phone solo"><div class="scr"><div class="bb anim">
+  <div class="bb-h"><b>Balances</b><span>Updated 09:42</span></div>
+  <div class="bb-tot"><small>Total · NGN</small><b>₦4,862,310.55</b><span>Across 4 naira accounts</span></div>
+  <div class="bb-cur"><div><small>USD</small><b>$2,140.00</b></div><div><small>GBP</small><b>£380.25</b></div></div>
+  <div class="bb-l">Accounts</div>
+  <div class="bb-acc"><i style="background:#4A5CFF">B1</i><div><b>Bank one · Current</b><small>••4821 · from alert</small></div><em>₦2,915,400.00</em></div>
+  <div class="bb-acc"><i style="background:#FF5A36">B2</i><div><b>Bank two · Savings</b><small>••0937 · from alert</small></div><em>₦1,402,910.55</em></div>
+  <div class="bb-acc"><i style="background:#0C9E7C">B2</i><div><b>Bank two · Domiciliary</b><small>••5530 · USD</small></div><em>$2,140.00</em></div>
+  <div class="bb-acc"><i style="background:#1B2142">B3</i><div><b>Bank three · Current</b><small>••7714 · from alert</small></div><em>₦544,000.00</em></div>
+  <div class="bb-alert"><i>⚡</i><span>New alert read: Bank one ••4821, balance updated.</span></div>
+</div></div></div><span class="preview-tag">Illustrative interface preview · app in development</span></div></div>
   </div>
-</section>
-
-<!-- ═══ FEATURES ═══ -->
-<section class="entry" id="features">
-  <span class="spine"></span><span class="folio">FOLIO 01</span>
-  <div class="wrap">
-    <div class="shead">
-      <span class="ref">What it does</span>
-      <h2>BankBalance, line by line.</h2>
-    </div>
-    <div class="feats">
-      <div class="feat-c rv"><span class="code">010</span><h3>All accounts together</h3><p>Multiple accounts across banks, totalled by currency for naira and foreign-currency balances.</p></div>
-      <div class="feat-c rv"><span class="code">020</span><h3>No credentials collected</h3><p>It works from the alerts your bank already sends. No bank logins, PINs or OTPs are ever requested.</p></div>
-      <div class="feat-c rv"><span class="code">030</span><h3>Local-first</h3><p>Your data is stored on your device, not sent to a server by default.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ HOW IT WORKS ═══ -->
-<section class="entry dark method">
-  <span class="spine"></span><span class="folio">FOLIO 02</span>
-  <div class="wrap">
-    <div class="shead">
-      <span class="ref">How it works</span>
-      <h2>Four steps, in order.</h2>
-    </div>
-    <div class="postings">
-      <div class="post rv"><span class="pn">Step 1 · Install</span><h3>Get the app</h3><p>Install BankBalance on your Android phone.</p></div>
-      <div class="post rv"><span class="pn">Step 2 · Allow</span><h3>Read alerts</h3><p>Give permission to read the bank alerts you already receive.</p></div>
-      <div class="post rv"><span class="pn">Step 3 · Total</span><h3>See balances</h3><p>Balances are grouped and totalled by currency.</p></div>
-      <div class="post rv"><span class="pn">Step 4 · Check</span><h3>One glance</h3><p>Open the app for your full position at any time.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ WHO IT'S FOR ═══ -->
-<section class="entry founder">
-  <span class="spine"></span><span class="folio">FOLIO 03</span>
-  <div class="wrap fit">
-    <div class="shead">
-      <span class="ref">Who it's for</span>
-      <h2>Built for the Nigerian reality.</h2>
-      <p class="lead">BankBalance is built by Prolion Ltd, a Lagos finance, tax and technology practice, from problems we meet in client work every week.</p>
-      <p class="note">// BankBalance is in development and not yet publicly available. Use the form on our homepage to be told when it launches.</p>
-    </div>
-    <ul>
-        <li>People with accounts at several Nigerian banks</li>
-        <li>Anyone holding both naira and foreign-currency accounts</li>
-        <li>Small business owners who track cash daily</li>
-        <li>Users who won't share bank logins with third-party apps</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ═══ OTHER PRODUCTS ═══ -->
-<section class="entry soft">
-  <span class="spine"></span><span class="folio">FOLIO 04</span>
-  <div class="wrap">
-    <div class="shead">
-      <span class="ref">More from Prolion</span>
-      <h2>Other products.</h2>
-    </div>
-    <div class="others">
-      <article class="app credo rv">
-        <div class="ah"><span class="g">Cx</span><div><b>CredoTax</b><span class="stat live">Live</span></div></div>
-        <p class="tag">Know what you owe, before the NRS asks.</p>
-        <a class="vl" href="/products/credotax">View CredoTax →</a>
-      </article>
-      <article class="app prixum rv">
-        <div class="ah"><span class="g">Px</span><div><b>Prixum</b><span class="stat live">Live</span></div></div>
-        <p class="tag">From transactions to financial clarity.</p>
-        <a class="vl" href="/products/prixum">View Prixum →</a>
-      </article>
-      <article class="app ff rv">
-        <div class="ah"><span class="g">Ff</span><div><b>Finance Flow</b><span class="stat build">Android · v1.0 build</span></div></div>
-        <p class="tag">Your money, every account, one view.</p>
-        <a class="vl" href="/products/finance-flow">View Finance Flow →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ CTA ═══ -->
-<section class="entry dark contact">
-  <span class="spine"></span><span class="folio">FOLIO 05</span>
-  <div class="wrap cta-band">
-    <div>
-      <span class="ref">Talk to us</span>
-      <h2>Need BankBalance set up, or something built for you?</h2>
-    </div>
-    <div class="hact">
-      <a href="/#contact" class="btn btn-gold">Get notified at launch <span class="arr">→</span></a>
-      <a href="/#contact" class="btn btn-line-dk">Request a consultation</a>
-    </div>
-  </div>
-</section>
-
+</section><div class="wrap specs-wrap"><div class="specs rv"><div><span>Platform</span><b>Android</b></div><div><span>Status</span><b>In development</b></div><div><span>Currencies</span><b>NGN, USD &amp; more</b></div><div><span>Storage</span><b>Local-first</b></div></div></div><section class="sec"><div class="wrap">
+  <div class="shead"><span class="eb">What it does</span><h2>Your true position, without handing over your logins.</h2></div>
+  <div class="feats"><div class="ft-c rv" style="--d:0.0s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></span><h3>All accounts together</h3><p>Several accounts at the same bank, several banks, naira and foreign currency, each tracked on its own.</p></div><div class="ft-c rv" style="--d:0.08s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20V4l12 16V4M3 10h18M3 14h18"/></svg></span><h3>Totals by currency</h3><p>Balances are summed per currency with exact decimal arithmetic. Naira is never mixed with dollars.</p></div><div class="ft-c rv" style="--d:0.16s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></span><h3>Reads your alerts</h3><p>With your permission, it reads bank notifications and SMS alerts on your phone and extracts the reported balance.</p></div><div class="ft-c rv" style="--d:0.0s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>No credentials, ever</h3><p>No bank logins, PINs or OTPs are collected. It only reads alerts your bank already sends you.</p></div><div class="ft-c rv" style="--d:0.08s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>You choose what counts</h3><p>Exclude an account from totals or hide it from the dashboard, independently.</p></div><div class="ft-c rv" style="--d:0.16s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></span><h3>Categories, budgets &amp; export</h3><p>Transactions are suggested a category, can feed monthly budgets, and export to CSV.</p></div></div>
+</div></section>
+<section class="sec dark" id="how"><div class="grid-bg"></div><div class="wrap" style="position:relative">
+  <div class="shead"><span class="eb">How it works</span><h2>From bank alert to balance.</h2><p class="lead">Balances are the latest reported figures from your alerts, not a live bank connection, and each one keeps its source and timestamp.</p></div>
+  <div class="steps"><span class="bar" aria-hidden="true"></span><div class="step rv" style="--d:0.0s"><span class="k">01</span><span class="t">Add</span><h3>Add your accounts</h3><p>Bank, account type, currency and the last four digits.</p></div><div class="step rv" style="--d:0.08s"><span class="k">02</span><span class="t">Allow</span><h3>Opt in to alerts</h3><p>Grant notification access. Nothing is read until you do.</p></div><div class="step rv" style="--d:0.16s"><span class="k">03</span><span class="t">Match</span><h3>Balances update</h3><p>Each alert is parsed and matched carefully to the right account.</p></div><div class="step rv" style="--d:0.24s"><span class="k">04</span><span class="t">Review</span><h3>See one total</h3><p>Unclear matches wait in a review queue instead of guessing.</p></div></div>
+</div></section>
+<section class="sec white"><div class="wrap fit">
+  <div class="shead"><span class="eb">Who it's for</span><h2>For anyone with more than one account.</h2><p class="lead">BankBalance comes from a simple problem we kept seeing: knowing your total cash means opening five banking apps.</p><p class="note">BankBalance is in development and not yet publicly available. The preview above is illustrative, with fictional figures. Use the form on our homepage to hear when it launches.</p></div>
+  <ul><li class="rv" style="--d:0.0s">People with accounts at several Nigerian banks</li><li class="rv" style="--d:0.06s">Anyone holding both naira and domiciliary accounts</li><li class="rv" style="--d:0.12s">Small business owners who check cash daily</li><li class="rv" style="--d:0.18s">Users who won't share bank logins with third-party apps</li></ul>
+</div></section>
+<section class="sec"><div class="wrap">
+  <div class="shead"><span class="eb">More from Prolion</span><h2>Other products.</h2></div>
+  <div class="others"><div class="oc rv"><span class="g g-credo">Cx</span><div><a href="/products/credotax"><b>CredoTax</b></a><span class="t">Know what you owe, before the NRS asks.</span></div><span class="arr">→</span></div><div class="oc rv"><span class="g g-prixum">Px</span><div><a href="/products/prixum"><b>Prixum</b></a><span class="t">From bank statements to financial statements.</span></div><span class="arr">→</span></div><div class="oc rv"><span class="g g-ff">Ff</span><div><a href="/products/finance-flow"><b>Finance Flow</b></a><span class="t">Your money, every account, one view.</span></div><span class="arr">→</span></div></div>
+</div></section><section class="sec dark cta"><div class="glow"></div><div class="wrap cta-band">
+  <div><span class="eb">Talk to us</span><h2>Want to know the moment BankBalance launches?</h2></div>
+  <div class="hact"><a href="/#contact" class="btn btn-sig">Get notified <span class="arr">→</span></a></div>
+</div></section></main>
 <footer class="ft"><div class="wrap">
   <div class="ftgrid">
     <div>
-      <a class="brand" href="/" aria-label="Prolion Ltd home">
-        <svg class="mk" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="8" fill="#122B21"/><rect x="1.5" y="1.5" width="37" height="37" rx="7.5" stroke="#B08A3E" stroke-opacity="0.55"/><path d="M13 28V12h7.2c3.4 0 5.6 2 5.6 5.1 0 3.2-2.2 5.2-5.7 5.2H17.4V28H13Z" fill="#D4AC5C"/><path d="M17.4 18.7h2.4c1.2 0 1.9-.6 1.9-1.6 0-1-.7-1.6-1.9-1.6h-2.4v3.2Z" fill="#122B21"/></svg>
-        <span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span>
-      </a>
-      <p class="ftabout">Finance, tax, data and technology for Nigerian businesses — plus the products we build to run them.</p>
-      <div class="ftsoc">
-      <a class="" href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18.5H8.34V9.5zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5V13.6c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39V18.5h2.54z"/></svg></a>
-      <a class="" href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="X (Twitter) (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a>
-      <a class="" href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.25 8.24-8.25zm-3.06 4.4c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82 0 1.07.78 2.11.89 2.25.11.14 1.54 2.35 3.73 3.3.52.22.93.36 1.25.46.52.17 1 .14 1.37.09.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38-.13-.01-.27-.01-.42-.01z"/></svg></a>
-      <a class="" href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-      </div>
+      <a class="brand" href="/" aria-label="Prolion Ltd home"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mkgf2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="#1B2142"/><path d="M12 30V10h9.2c4.6 0 7.4 2.7 7.4 6.6 0 4-2.9 6.7-7.5 6.7H17v6.7z" fill="url(#mkgf2)"/><path d="M17 18.9h3.6c1.7 0 2.6-.9 2.6-2.3s-.9-2.2-2.6-2.2H17z" fill="#1B2142"/><circle cx="29" cy="29" r="3" fill="url(#mkgf2)"/></svg><span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
+      <p class="ftabout">Finance, tax, data and technology for Nigerian businesses, and the software we build to run them.</p>
+      <div class="ftsoc"><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67v9h2.67v-9zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5v-4.9c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39v4.37h2.54z"/></svg></a><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm0 1.67a8.25 8.25 0 0 1 8.25 8.24c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24zM8.98 7.07c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82s.78 2.11.89 2.25c.11.14 1.54 2.35 3.73 3.3 1.82.79 2.2.63 2.62.59.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38h-.42z"/></svg></a><a href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
     </div>
-    <div class="ftcol"><h4>Services</h4><ul>
-      <li><a href="/#services">Bookkeeping</a></li><li><a href="/#services">Tax returns</a></li><li><a href="/#services">Management accounts</a></li><li><a href="/#services">Financial modelling</a></li><li><a href="/#services">Data &amp; analytics</a></li>
-    </ul></div>
-    <div class="ftcol"><h4>Products</h4><ul>
-      <li><a href="/products/credotax">CredoTax</a></li>
-      <li><a href="/products/prixum">Prixum</a></li>
-      <li><a href="/products/bankbalance">BankBalance</a></li>
-      <li><a href="/products/finance-flow">Finance Flow</a></li>
-    </ul></div>
-    <div class="ftcol"><h4>Company</h4><ul>
-      <li><a href="/#founder">Founder</a></li><li><a href="/#method">Method</a></li><li><a href="/#contact">Contact</a></li>
-    </ul></div>
-    <div class="ftcol"><h4>Connect</h4><ul>
-      <li><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a></li>
-      <li><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">X · @uk_chike ↗</a></li>
-      <li><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">WhatsApp · +234 806 068 0927 ↗</a></li>
-      <li><a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a></li>
-    </ul></div>
+    <div class="ftcol"><h4>Services</h4><ul><li><a href="/#services">Bookkeeping</a></li><li><a href="/#services">Tax returns</a></li><li><a href="/#services">Management accounts</a></li><li><a href="/#services">Financial modelling</a></li><li><a href="/#services">Data &amp; analytics</a></li></ul></div>
+    <div class="ftcol"><h4>Products</h4><ul><li><a href="/products/credotax">CredoTax</a></li><li><a href="/products/prixum">Prixum</a></li><li><a href="/products/finance-flow">Finance Flow</a></li><li><a href="/products/bankbalance">BankBalance</a></li></ul></div>
+    <div class="ftcol"><h4>Company</h4><ul><li><a href="/#founder">Founder</a></li><li><a href="/#method">Method</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+    <div class="ftcol"><h4>Connect</h4><ul><li><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li><li><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer">X · @uk_chike ↗</a></li><li><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer">WhatsApp · +234 806 068 0927 ↗</a></li><li><a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a></li></ul></div>
   </div>
-  <div class="ftbot">
-    <span>© <span id="yr">2026</span> Prolion Ltd · RC 9642532</span>
-    <span>Built in Lagos · Numbers, compliance, software.</span>
-  </div>
+  <div class="ftbot"><span>© <span id="yr">2026</span> Prolion Ltd · RC 9642532 · Lagos, Nigeria</span><span>Numbers, compliance, software.</span></div>
 </div></footer>
-
-<script src="/assets/site.js" defer></script>
 </body>
 </html>

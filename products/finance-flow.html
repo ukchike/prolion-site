@@ -1,220 +1,157 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Finance Flow — personal & small-business finance tracker · Prolion Ltd</title>
-<meta name="description" content="Finance Flow by Prolion Ltd: an Android finance tracker for individuals and small businesses. Track accounts and transactions, set budgets, follow subscriptions and export records." />
+<title>Finance Flow — money manager for Android · Prolion Ltd</title>
+<meta name="description" content="Finance Flow is an Android money manager for individuals and small businesses: one-line quick add, budgets that pace your spending, projects, home-screen widgets, statement import, bank alerts, PIN lock and offline backups." />
 <link rel="canonical" href="/products/finance-flow" />
-<meta property="og:title" content="Finance Flow — personal & small-business finance tracker · Prolion Ltd" />
-<meta property="og:description" content="Finance Flow by Prolion Ltd: an Android finance tracker for individuals and small businesses. Track accounts and transactions, set budgets, follow subscriptions and export records." />
+<meta name="theme-color" content="#0A0D1A" />
+<meta property="og:title" content="Finance Flow — money manager for Android · Prolion Ltd" />
+<meta property="og:description" content="Finance Flow is an Android money manager for individuals and small businesses: one-line quick add, budgets that pace your spending, projects, home-screen widgets, statement import, bank alerts, PIN lock and offline backups." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Prolion Ltd" />
 <meta property="og:image" content="/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Finance Flow — personal & small-business finance tracker · Prolion Ltd" />
-<meta name="twitter:description" content="Finance Flow by Prolion Ltd: an Android finance tracker for individuals and small businesses. Track accounts and transactions, set budgets, follow subscriptions and export records." />
+<meta name="twitter:title" content="Finance Flow — money manager for Android · Prolion Ltd" />
+<meta name="twitter:description" content="Finance Flow is an Android money manager for individuals and small businesses: one-line quick add, budgets that pace your spending, projects, home-screen widgets, statement import, bank alerts, PIN lock and offline backups." />
 <meta name="twitter:image" content="/og-image.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='9'%20fill='%230B1F18'/%3E%3Cpath%20d='M13%2028V12h7.2c3.4%200%205.6%202%205.6%205.1%200%203.2-2.2%205.2-5.7%205.2H17.4V28H13Z'%20fill='%23D4AC5C'/%3E%3Cpath%20d='M17.4%2018.7h2.4c1.2%200%201.9-.6%201.9-1.6%200-1-.7-1.6-1.9-1.6h-2.4v3.2Z'%20fill='%230B1F18'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20aria-hidden='true'%3E%3Cdefs%3E%3ClinearGradient%20id='mkgf'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FF5A36'/%3E%3Cstop%20offset='1'%20stop-color='%23FFB547'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='40'%20height='40'%20rx='11'%20fill='%230E1222'/%3E%3Cpath%20d='M12%2030V10h9.2c4.6%200%207.4%202.7%207.4%206.6%200%204-2.9%206.7-7.5%206.7H17v6.7z'%20fill='url(%23mkgf)'/%3E%3Cpath%20d='M17%2018.9h3.6c1.7%200%202.6-.9%202.6-2.3s-.9-2.2-2.6-2.2H17z'%20fill='%230E1222'/%3E%3Ccircle%20cx='29'%20cy='29'%20r='3'%20fill='url(%23mkgf)'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Finance Flow", "operatingSystem": "Android", "applicationCategory": "FinanceApplication", "publisher": {"@type": "Organization", "name": "Prolion Ltd"}, "description": "A personal and small-business money manager for Android: quick add, budgets, projects, widgets, statement import and backups."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When can I get Finance Flow?", "acceptedAnswer": {"@type": "Answer", "text": "Finance Flow is being prepared for release on Google Play. Use the form on our homepage to be told when it's available."}}, {"@type": "Question", "name": "Does it need my bank login?", "acceptedAnswer": {"@type": "Answer", "text": "No. Finance Flow never asks for bank logins, PINs or OTPs. You enter transactions yourself, import a statement file, or, in the Full build, let it read the bank alerts already on your phone."}}, {"@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your phone. Finance Flow works offline and keeps your records locally. You can export a backup file at any time and restore it later; restores merge records without creating duplicates."}}, {"@type": "Question", "name": "What's the difference between the Standard and Full builds?", "acceptedAnswer": {"@type": "Answer", "text": "Standard never asks for notification access. Full adds Bank Alerts, the Wi-Fi desktop editor and the optional AI assistant, which need extra permissions. You choose the one you're comfortable with."}}, {"@type": "Question", "name": "Which statement files can it import?", "acceptedAnswer": {"@type": "Answer", "text": "CSV, TSV, TXT, Excel (XLSX) and PDF statements. You review what was read before anything is saved."}}, {"@type": "Question", "name": "Does the AI assistant cost anything?", "acceptedAnswer": {"@type": "Answer", "text": "The assistant is optional and off by default. It uses your own Claude API key, so it only runs, and you only pay your provider, if you choose to set it up."}}, {"@type": "Question", "name": "Can I use it for a small business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Projects with budgets and commitments, multiple accounts, transfers, receipts and reconciliation make it suitable for sole traders and small teams as well as personal use."}}]}</script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to content</a>
+<div class="prog" aria-hidden="true"></div>
 <header class="hdr" id="top">
-  <nav class="nav wrap" id="nav">
-    <a class="brand" href="/" aria-label="Prolion Ltd home">
-      <svg class="mk" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="8" fill="#0B1F18"/><rect x="1.5" y="1.5" width="37" height="37" rx="7.5" stroke="#B08A3E" stroke-opacity="0.55"/><path d="M13 28V12h7.2c3.4 0 5.6 2 5.6 5.1 0 3.2-2.2 5.2-5.7 5.2H17.4V28H13Z" fill="#D4AC5C"/><path d="M17.4 18.7h2.4c1.2 0 1.9-.6 1.9-1.6 0-1-.7-1.6-1.9-1.6h-2.4v3.2Z" fill="#0B1F18"/></svg>
-      <span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span>
-    </a>
-    <div class="nlinks">
-      <a href="/#services">Services</a><a href="/#method">Method</a><a href="/#software" aria-current="page">Products</a><a href="/#founder">Founder</a>
-    </div>
-    <div class="ncta">
-      <a class="iconl" href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18.5H8.34V9.5zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5V13.6c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39V18.5h2.54z"/></svg></a>
-      <a class="iconl" href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="X (Twitter) (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a>
-      <a class="iconl" href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.25 8.24-8.25zm-3.06 4.4c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82 0 1.07.78 2.11.89 2.25.11.14 1.54 2.35 3.73 3.3.52.22.93.36 1.25.46.52.17 1 .14 1.37.09.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38-.13-.01-.27-.01-.42-.01z"/></svg></a>
-      <a class="iconl" href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-      <a href="/#contact" class="btn btn-gold">Request a consultation</a>
-      <button class="tgl" id="tgl" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="nav wrap" id="nav" aria-label="Main">
+    <a class="brand" href="/" aria-label="Prolion Ltd home"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mkgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="#0E1222"/><path d="M12 30V10h9.2c4.6 0 7.4 2.7 7.4 6.6 0 4-2.9 6.7-7.5 6.7H17v6.7z" fill="url(#mkgh)"/><path d="M17 18.9h3.6c1.7 0 2.6-.9 2.6-2.3s-.9-2.2-2.6-2.2H17z" fill="#0E1222"/><circle cx="29" cy="29" r="3" fill="url(#mkgh)"/></svg><span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
+    <div class="nlinks"><a href="/#services">Services</a><a href="/#method">Method</a><a href="/#products" aria-current="page">Products</a><a href="/#founder">Founder</a></div>
+    <div class="ncta"><a class="iconl" href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67v9h2.67v-9zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5v-4.9c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39v4.37h2.54z"/></svg></a><a class="iconl" href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a><a class="iconl" href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm0 1.67a8.25 8.25 0 0 1 8.25 8.24c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24zM8.98 7.07c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82s.78 2.11.89 2.25c.11.14 1.54 2.35 3.73 3.3 1.82.79 2.2.63 2.62.59.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38h-.42z"/></svg></a><a class="iconl" href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a><a href="/#contact" class="btn btn-sig">Request a consultation</a>
+      <button class="tgl" id="tgl" aria-label="Open menu" aria-expanded="false" aria-controls="mob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </nav>
-  <div class="mobile" id="mob"><div class="wrap">
-    <a href="/#services">Services</a><a href="/#method">Method</a><a href="/#software" aria-current="page">Products</a><a href="/#founder">Founder</a>
-    <a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a>
-    <a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">X · @uk_chike ↗</a>
-    <a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">WhatsApp · +234 806 068 0927 ↗</a>
-    <a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a>
-    <a href="/#contact" class="btn btn-gold">Request a consultation</a>
-  </div></div>
+  <div class="mobile" id="mob"><div class="wrap"><a href="/#services">Services</a><a href="/#method">Method</a><a href="/#products" aria-current="page">Products</a><a href="/#founder">Founder</a><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer">X · @uk_chike ↗</a><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer">WhatsApp · +234 806 068 0927 ↗</a><a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a><a href="/#contact" class="btn btn-sig">Request a consultation</a></div></div>
 </header>
-
-<!-- ═══ PRODUCT HERO ═══ -->
-<section class="hero p-hero">
+<main id="main">
+<section class="hero p-hero dark"><div class="grid-bg"></div><div class="glow"></div><div class="glow b"></div>
   <div class="wrap hgrid">
-    <div>
-      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Prolion</a><span>/</span><a href="/#software">Products</a><span>/</span><span aria-current="page">Finance Flow</span></nav>
-      <div class="p-id"><span class="g ff">Ff</span><span class="stat build">Android · v1.0 build</span></div>
-      <h1>Your money, every account, <em>one view.</em></h1>
-      <p class="lead">A personal and small-business finance tracker for Android. Track accounts and transactions, set budgets, follow subscriptions and export your records.</p>
-      <div class="hact">
-        <a href="/#contact" class="btn btn-gold">Get notified at launch <span class="arr">→</span></a>
-        <a href="#features" class="btn btn-line-dk">See what it does</a>
-      </div>
+    <div class="hero-in">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Prolion</a><span>/</span><a href="/#products">Products</a><span>/</span><span aria-current="page">Finance Flow</span></nav>
+      <div class="p-id"><span class="g g-ff">Ff</span><span class="stat build">Android · Coming to Google Play</span></div>
+      <h1>Your money, every account, <span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">one view.</span></h1>
+      <p class="lead">Finance Flow is a complete money manager for Android, for your personal finances or a small business. Log a transaction in one line, see what's left to spend today, and keep every account, budget and project in one place, all on your phone.</p>
+      <div class="hact"><a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#tour" class="btn btn-ghost">Take the tour</a></div>
     </div>
-    <div class="journal spec posted">
-      <div class="j-head"><span class="jt">Spec sheet · Finance Flow</span><span class="jd"></span></div>
-      <div class="j-body">
-        <div class="j-line"><span class="acct">Platform</span><span class="v">Android</span></div>
-        <div class="j-line"><span class="acct">Status</span><span class="v">v1.0 build</span></div>
-        <div class="j-line"><span class="acct">Import</span><span class="v">CSV statements</span></div>
-        <div class="j-line"><span class="acct">Export</span><span class="v">Your data, your format</span></div>
-      </div>
-      <div class="j-total"><span class="bl">Built by Prolion Ltd</span><span class="bv"><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>Lagos</span></div>
-      <div class="j-foot">Designed for how Nigerian businesses actually work.</div>
-    </div>
+    <div class="hero-in"><div class="phones-hero">
+          <div class="phone back"><div class="scr" data-cycle="3600"><img class="on" src="/assets/shots/ff-budgets-dark.webp" alt="" width="600" height="1298"><img src="/assets/shots/ff-stats-dark.webp" alt="" width="600" height="1298"></div></div>
+          <div class="phone front"><div class="scr" data-cycle="3200"><img class="on" src="/assets/shots/ff-dashboard-dark.webp" alt="Finance Flow home screen" width="600" height="1298"><img src="/assets/shots/ff-dashboard.webp" alt="" width="600" height="1298"><img src="/assets/shots/ff-transactions.webp" alt="" width="600" height="1298"></div></div>
+        </div></div>
   </div>
-</section>
-
-<!-- ═══ FEATURES ═══ -->
-<section class="entry" id="features">
-  <span class="spine"></span><span class="folio">FOLIO 01</span>
-  <div class="wrap">
-    <div class="shead">
-      <span class="ref">What it does</span>
-      <h2>Finance Flow, line by line.</h2>
-    </div>
-    <div class="feats">
-      <div class="feat-c rv"><span class="code">010</span><h3>Accounts & categories</h3><p>Track multiple accounts and organise every transaction into categories that suit you.</p></div>
-      <div class="feat-c rv"><span class="code">020</span><h3>Budgets & subscriptions</h3><p>Set budgets and keep recurring subscriptions in view before they renew.</p></div>
-      <div class="feat-c rv"><span class="code">030</span><h3>Import & export</h3><p>Import CSV statements to get started fast; export your records whenever you need them.</p></div>
-    </div>
+</section><div class="wrap specs-wrap"><div class="specs rv"><div><span>Platform</span><b>Android</b></div><div><span>Works</span><b>Offline · on-device</b></div><div><span>Widgets</span><b>8 home-screen</b></div><div><span>Imports</span><b>CSV · XLSX · PDF</b></div></div></div><section class="sec dark" id="tour" style="margin-top:4rem"><div class="grid-bg"></div><div class="wrap split" style="position:relative">
+  <div>
+    <span class="eb">Quick add</span>
+    <h2 style="margin:.9rem 0 .9rem">Type it the way you'd say it.</h2>
+    <p class="lead">Finance Flow reads plain shorthand. Type “5k fuel cash” and it fills in the amount, category and account. It takes about two seconds, which is why people actually keep it up.</p>
   </div>
-</section>
-
-<!-- ═══ HOW IT WORKS ═══ -->
-<section class="entry dark method">
-  <span class="spine"></span><span class="folio">FOLIO 02</span>
-  <div class="wrap">
-    <div class="shead">
-      <span class="ref">How it works</span>
-      <h2>Four steps, in order.</h2>
-    </div>
-    <div class="postings">
-      <div class="post rv"><span class="pn">Step 1 · Add</span><h3>Set up accounts</h3><p>Add your accounts and categories.</p></div>
-      <div class="post rv"><span class="pn">Step 2 · Record</span><h3>Track spending</h3><p>Log transactions or import a CSV statement.</p></div>
-      <div class="post rv"><span class="pn">Step 3 · Plan</span><h3>Set budgets</h3><p>Create budgets and add your subscriptions.</p></div>
-      <div class="post rv"><span class="pn">Step 4 · Review</span><h3>Export & review</h3><p>See where money goes and export records when needed.</p></div>
-    </div>
+  <div>
+    <div class="qa" data-qa="#qaOut" data-demos="[{&quot;t&quot;: &quot;5k fuel cash&quot;, &quot;o&quot;: [[&quot;Amount&quot;, &quot;\u20a65,000&quot;], [&quot;Category&quot;, &quot;Fuel&quot;], [&quot;Account&quot;, &quot;Cash&quot;], [&quot;Type&quot;, &quot;Expense&quot;]]}, {&quot;t&quot;: &quot;+250k salary&quot;, &quot;o&quot;: [[&quot;Amount&quot;, &quot;\u20a6250,000&quot;], [&quot;Category&quot;, &quot;Salary&quot;], [&quot;Type&quot;, &quot;Income&quot;]]}, {&quot;t&quot;: &quot;12k lunch with team&quot;, &quot;o&quot;: [[&quot;Amount&quot;, &quot;\u20a612,000&quot;], [&quot;Category&quot;, &quot;Food &amp; Dining&quot;], [&quot;Note&quot;, &quot;with team&quot;]]}]"><span class="bolt">⚡</span><span class="typed"></span><span class="caret"></span><span class="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+    <div class="qa-out" id="qaOut" aria-live="polite"></div>
+    <p class="cap">Demonstration of the quick-add field on the Home screen.</p>
   </div>
-</section>
+</div></section>
 
-<!-- ═══ WHO IT'S FOR ═══ -->
-<section class="entry founder">
-  <span class="spine"></span><span class="folio">FOLIO 03</span>
-  <div class="wrap fit">
-    <div class="shead">
-      <span class="ref">Who it's for</span>
-      <h2>Built for the Nigerian reality.</h2>
-      <p class="lead">Finance Flow is built by Prolion Ltd, a Lagos finance, tax and technology practice, from problems we meet in client work every week.</p>
-      <p class="note">// Finance Flow v1.0 is being prepared for the Google Play Store. Use the form on our homepage to be told when it is released.</p>
+<section class="sec"><div class="wrap">
+  <div class="shead"><span class="eb">The app</span><h2>Four screens that do most of the work.</h2><p class="lead">Real screens from the Android app, shown with its built-in sample data.</p></div>
+  <div class="gal" data-gal>
+    <div class="gal-tabs" role="tablist" aria-label="Finance Flow screens">
+      <button class="gal-tab" role="tab" aria-selected="true" aria-controls="fg0"><b>Home</b><span>Total balance, what's left to spend this month with a daily allowance, and one-tap logging for your most-used categories.</span></button>
+      <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg1"><b>Stats</b><span>Where the money went by category and sub-category, compared with last month on the same days.</span></button>
+      <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg2"><b>History</b><span>Every transaction, searchable and filterable, in a list or a calendar, with receipts, review and bulk edit.</span></button>
+      <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg3"><b>Budgets</b><span>Monthly budgets that tell you if you're on pace, ahead of pace or over, and how much you can spend per day.</span></button>
     </div>
-    <ul>
-        <li>Individuals managing personal finances</li>
-        <li>Sole traders and small businesses</li>
-        <li>Anyone tracking recurring subscriptions</li>
-        <li>People moving off spreadsheets to an app</li>
-    </ul>
+    <div class="gal-view rv-s"><div class="gal-stack">
+      <div id="fg0" role="tabpanel" class="on"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-dashboard.webp" alt="Finance Flow home screen" loading="lazy" width="600" height="1298"></div></div></div>
+      <div id="fg1" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-stats.webp" alt="Finance Flow stats screen" loading="lazy" width="600" height="1298"></div></div></div>
+      <div id="fg2" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-transactions.webp" alt="Finance Flow transaction history" loading="lazy" width="600" height="1298"></div></div></div>
+      <div id="fg3" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-budgets-dark.webp" alt="Finance Flow budgets screen in dark mode" loading="lazy" width="600" height="1298"></div></div></div>
+    </div></div>
   </div>
-</section>
+</div></section>
 
-<!-- ═══ OTHER PRODUCTS ═══ -->
-<section class="entry soft">
-  <span class="spine"></span><span class="folio">FOLIO 04</span>
-  <div class="wrap">
-    <div class="shead">
-      <span class="ref">More from Prolion</span>
-      <h2>Other products.</h2>
-    </div>
-    <div class="others">
-      <article class="app credo rv">
-        <div class="ah"><span class="g">Cx</span><div><b>CredoTax</b><span class="stat live">Live</span></div></div>
-        <p class="tag">Know what you owe, before the NRS asks.</p>
-        <a class="vl" href="/products/credotax">View CredoTax →</a>
-      </article>
-      <article class="app prixum rv">
-        <div class="ah"><span class="g">Px</span><div><b>Prixum</b><span class="stat live">Live</span></div></div>
-        <p class="tag">From transactions to financial clarity.</p>
-        <a class="vl" href="/products/prixum">View Prixum →</a>
-      </article>
-      <article class="app bankbal rv">
-        <div class="ah"><span class="g">Bb</span><div><b>BankBalance</b><span class="stat build">Android · In build</span></div></div>
-        <p class="tag">Every bank balance, on one screen.</p>
-        <a class="vl" href="/products/bankbalance">View BankBalance →</a>
-      </article>
-    </div>
+<section class="sec alt"><div class="wrap">
+  <div class="shead"><span class="eb">Everything inside</span><h2>Built to be the only money app you need.</h2></div>
+  <div class="ff-groups">
+    <div class="ffg rv"><div class="hd"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span><div><span>Capture</span><h3>Get it in, fast</h3></div></div><ul><li><b>One-line quick add</b>Shorthand like “5k fuel cash” becomes a complete transaction.</li><li><b>Statement import</b>Bring in CSV, TSV, TXT, Excel or PDF statements and review them before saving.</li><li><b>Bank alerts (Full build)</b>Optionally reads the bank alerts already on your phone and drafts the transaction for you.</li><li><b>Receipts &amp; splits</b>Attach a photo of the receipt and split one payment across categories.</li></ul></div>
+    <div class="ffg rv"><div class="hd"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><div><span>Plan</span><h3>Spend on purpose</h3></div></div><ul><li><b>Budgets that pace you</b>See if each budget is on pace, and what you can spend per day for the rest of the month.</li><li><b>Goals</b>Set savings goals and track progress toward them.</li><li><b>Recurring &amp; scheduled</b>Recurring bills and scheduled payments, with optional reminders before they fall due.</li><li><b>Projects &amp; commitments</b>Group spending under a project such as a renovation or an event, with its own budget, funding and commitments.</li></ul></div>
+    <div class="ffg rv"><div class="hd"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/></svg></span><div><span>Understand</span><h3>Know where it went</h3></div></div><ul><li><b>Stats by category</b>Breakdowns by category and sub-category, with month-on-month comparison.</li><li><b>List or calendar</b>View history as a list or as a calendar of daily spending.</li><li><b>Multiple accounts &amp; transfers</b>Cash, bank and savings accounts, with transfers between them that don't distort spending.</li><li><b>Reconciliation</b>Check your recorded balance against what the bank says, and fix the difference.</li></ul></div>
+    <div class="ffg rv"><div class="hd"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><span>Control</span><h3>Your data stays yours</h3></div></div><ul><li><b>PIN &amp; biometric lock</b>Lock the app with a PIN or your fingerprint.</li><li><b>Offline &amp; on-device</b>Works without internet; your records live on your phone.</li><li><b>Backup &amp; restore</b>Export a backup file and restore it later. Restores merge by record and never duplicate.</li><li><b>Light, dark &amp; your accent</b>Light and dark themes, and an accent colour you choose.</li></ul></div>
   </div>
-</section>
+</div></section>
 
-<!-- ═══ CTA ═══ -->
-<section class="entry dark contact">
-  <span class="spine"></span><span class="folio">FOLIO 05</span>
-  <div class="wrap cta-band">
-    <div>
-      <span class="ref">Talk to us</span>
-      <h2>Need Finance Flow set up, or something built for you?</h2>
-    </div>
-    <div class="hact">
-      <a href="/#contact" class="btn btn-gold">Get notified at launch <span class="arr">→</span></a>
-      <a href="/#contact" class="btn btn-line-dk">Request a consultation</a>
-    </div>
+<section class="sec white"><div class="wrap split">
+  <div>
+    <span class="eb">Home-screen widgets</span>
+    <h2 style="margin:.9rem 0 .9rem">Your numbers, without opening the app.</h2>
+    <p class="lead">Eight widgets put your balance, daily allowance, budgets and recent transactions on your home screen. There's also a Quick Settings tile to add a transaction from anywhere.</p>
   </div>
-</section>
+  <div class="widgets"><div class="wd hl rv" style="--d:0.0s"><span class="wl">Balance</span><div><b>Total balance</b><p>Your total balance at a glance.</p></div></div><div class="wd rv" style="--d:0.06s"><span class="wl">Left to spend</span><div><b>₦7k / day</b><p>What's left this month and your daily allowance.</p><div class=wbar><i></i></div></div></div><div class="wd rv" style="--d:0.12s"><span class="wl">Balance, in &amp; out</span><div><b>This period</b><p>Balance with income and spending this period.</p></div></div><div class="wd rv" style="--d:0.18s"><span class="wl">Budgets</span><div><b>Top categories</b><p>Overall budget use and your top categories.</p><div class=wbar><i></i></div></div></div><div class="wd rv" style="--d:0.0s"><span class="wl">Recent</span><div><b>Latest entries</b><p>Your most recent transactions.</p></div></div><div class="wd rv" style="--d:0.06s"><span class="wl">Accounts</span><div><b>Every account</b><p>Balances of each account.</p></div></div><div class="wd hl rv" style="--d:0.12s"><span class="wl">Quick add</span><div><b>One tap</b><p>Add an expense or income, or jump to Budgets or Stats.</p></div></div><div class="wd rv" style="--d:0.18s"><span class="wl">Summary</span><div><b>The full picture</b><p>A larger summary of your month.</p></div></div></div>
+</div></section>
 
+<section class="sec dark"><div class="grid-bg"></div><div class="wrap" style="position:relative">
+  <div class="shead"><span class="eb">For power users</span><h2>Bigger screen, smarter answers.</h2><p class="lead">Two optional extras in the Full build, both off until you turn them on.</p></div>
+  <div class="ff-groups">
+    <div class="ffg rv" style="background:var(--night-2);border-color:var(--line-inv-2)"><div class="hd"><span class="ic" style="background:var(--grad);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.6a10 10 0 0 1 14 0M8.5 16.1a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 20 0M12 20h.01"/></svg></span><div><span style="color:var(--t-inv-faint)">Wi-Fi desktop editor</span><h3>Edit on your laptop</h3></div></div><p style="color:var(--t-inv-mute)">Open a page on a laptop on the same Wi-Fi, enter the pairing code shown in the app, and edit your records on a full keyboard and screen. Every request is encrypted with keys derived from that code, and the phone stays the single source of truth.</p></div>
+    <div class="ffg rv" style="background:var(--night-2);border-color:var(--line-inv-2);--d:.08s"><div class="hd"><span class="ic" style="background:var(--grad);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z"/></svg></span><div><span style="color:var(--t-inv-faint)">AI assistant</span><h3>Ask about your money</h3></div></div><p style="color:var(--t-inv-mute)">An optional assistant that uses your own Claude API key. Ask “How much did I spend on transport since January?” or “Which subscriptions cost the most?”, or have it fix miscategorised transactions. It stays off until you add a key.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark" style="padding-top:0"><div class="wrap">
+  <div class="shead"><span class="eb">Gallery</span><h2>Light or dark, it's your call.</h2></div>
+  <div class="strip" tabindex="0" aria-label="Finance Flow screenshots, scroll sideways"><figure class="rv" style="--d:0.0s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-dashboard.webp" alt="Finance Flow Home screen" loading="lazy" width="600" height="1298"></div></div><figcaption>Home</figcaption></figure><figure class="rv" style="--d:0.06s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-stats.webp" alt="Finance Flow Stats screen" loading="lazy" width="600" height="1298"></div></div><figcaption>Stats</figcaption></figure><figure class="rv" style="--d:0.12s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-transactions.webp" alt="Finance Flow History screen" loading="lazy" width="600" height="1298"></div></div><figcaption>History</figcaption></figure><figure class="rv" style="--d:0.18s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-budgets-dark.webp" alt="Finance Flow Budgets · dark screen" loading="lazy" width="600" height="1298"></div></div><figcaption>Budgets · dark</figcaption></figure><figure class="rv" style="--d:0.24s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-dashboard-dark.webp" alt="Finance Flow Home · dark screen" loading="lazy" width="600" height="1298"></div></div><figcaption>Home · dark</figcaption></figure><figure class="rv" style="--d:0.3s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-stats-dark.webp" alt="Finance Flow Stats · dark screen" loading="lazy" width="600" height="1298"></div></div><figcaption>Stats · dark</figcaption></figure><figure class="rv" style="--d:0.36s"><div class="phone"><div class="scr"><img src="/assets/shots/ff-transactions-dark.webp" alt="Finance Flow History · dark screen" loading="lazy" width="600" height="1298"></div></div><figcaption>History · dark</figcaption></figure></div>
+  <p class="cap">Screens from the Android app with its built-in sample data. Swipe or scroll sideways for more.</p>
+</div></section>
+
+<section class="sec white"><div class="wrap">
+  <div class="shead c"><span class="eb">Privacy</span><h2>No bank logins. No account to create.</h2><p class="lead">Finance Flow keeps your records on your phone. It never asks for bank credentials, works offline, and only uses extra permissions for features you choose to switch on.</p></div>
+  <div class="feats"><div class="ft-c rv" style="--d:0.0s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><h3>On-device storage</h3><p>Your transactions, budgets and projects are stored locally on your phone.</p></div><div class="ft-c rv" style="--d:0.08s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Two builds, your choice</h3><p>The Standard build never requests notification access; the Full build adds Bank Alerts for those who want them.</p></div><div class="ft-c rv" style="--d:0.16s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></span><h3>Leave any time</h3><p>Export your full records as a backup file whenever you like.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="shead c"><span class="eb">Questions</span><h2>Finance Flow, answered.</h2></div>
+  <div class="faq"><details class="rv"><summary>When can I get Finance Flow?</summary><p>Finance Flow is being prepared for release on Google Play. Use the form on our homepage to be told when it's available.</p></details><details class="rv"><summary>Does it need my bank login?</summary><p>No. Finance Flow never asks for bank logins, PINs or OTPs. You enter transactions yourself, import a statement file, or, in the Full build, let it read the bank alerts already on your phone.</p></details><details class="rv"><summary>Where is my data stored?</summary><p>On your phone. Finance Flow works offline and keeps your records locally. You can export a backup file at any time and restore it later; restores merge records without creating duplicates.</p></details><details class="rv"><summary>What's the difference between the Standard and Full builds?</summary><p>Standard never asks for notification access. Full adds Bank Alerts, the Wi-Fi desktop editor and the optional AI assistant, which need extra permissions. You choose the one you're comfortable with.</p></details><details class="rv"><summary>Which statement files can it import?</summary><p>CSV, TSV, TXT, Excel (XLSX) and PDF statements. You review what was read before anything is saved.</p></details><details class="rv"><summary>Does the AI assistant cost anything?</summary><p>The assistant is optional and off by default. It uses your own Claude API key, so it only runs, and you only pay your provider, if you choose to set it up.</p></details><details class="rv"><summary>Can I use it for a small business?</summary><p>Yes. Projects with budgets and commitments, multiple accounts, transfers, receipts and reconciliation make it suitable for sole traders and small teams as well as personal use.</p></details></div>
+</div></section>
+<section class="sec white"><div class="wrap fit">
+  <div class="shead"><span class="eb">Who it's for</span><h2>For anyone who wants to know where the money goes.</h2><p class="lead">Finance Flow is built by Prolion Ltd. It started as the tool we wanted for our own money: fast enough to keep up with, detailed enough for a small business.</p><p class="note">Finance Flow is being prepared for release on Google Play. Use the form on our homepage to hear when it's available.</p></div>
+  <ul><li class="rv" style="--d:0.0s">Individuals managing personal finances and savings goals</li><li class="rv" style="--d:0.06s">Sole traders and small businesses tracking cash and projects</li><li class="rv" style="--d:0.12s">Households running a budget across several accounts</li><li class="rv" style="--d:0.18s">Anyone moving off a spreadsheet onto their phone</li><li class="rv" style="--d:0.24s">People who won't give a money app their bank login</li></ul>
+</div></section>
+<section class="sec"><div class="wrap">
+  <div class="shead"><span class="eb">More from Prolion</span><h2>Other products.</h2></div>
+  <div class="others"><div class="oc rv"><span class="g g-credo">Cx</span><div><a href="/products/credotax"><b>CredoTax</b></a><span class="t">Know what you owe, before the NRS asks.</span></div><span class="arr">→</span></div><div class="oc rv"><span class="g g-prixum">Px</span><div><a href="/products/prixum"><b>Prixum</b></a><span class="t">From bank statements to financial statements.</span></div><span class="arr">→</span></div><div class="oc rv"><span class="g g-bankbal">Bb</span><div><a href="/products/bankbalance"><b>BankBalance</b></a><span class="t">Every bank balance, on one screen.</span></div><span class="arr">→</span></div></div>
+</div></section><section class="sec dark cta"><div class="glow"></div><div class="wrap cta-band">
+  <div><span class="eb">Talk to us</span><h2>Be first to get Finance Flow.</h2></div>
+  <div class="hact"><a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#tour" class="btn btn-ghost">Back to the tour</a></div>
+</div></section></main>
 <footer class="ft"><div class="wrap">
   <div class="ftgrid">
     <div>
-      <a class="brand" href="/" aria-label="Prolion Ltd home">
-        <svg class="mk" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="8" fill="#122B21"/><rect x="1.5" y="1.5" width="37" height="37" rx="7.5" stroke="#B08A3E" stroke-opacity="0.55"/><path d="M13 28V12h7.2c3.4 0 5.6 2 5.6 5.1 0 3.2-2.2 5.2-5.7 5.2H17.4V28H13Z" fill="#D4AC5C"/><path d="M17.4 18.7h2.4c1.2 0 1.9-.6 1.9-1.6 0-1-.7-1.6-1.9-1.6h-2.4v3.2Z" fill="#122B21"/></svg>
-        <span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span>
-      </a>
-      <p class="ftabout">Finance, tax, data and technology for Nigerian businesses — plus the products we build to run them.</p>
-      <div class="ftsoc">
-      <a class="" href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18.5H8.34V9.5zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5V13.6c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39V18.5h2.54z"/></svg></a>
-      <a class="" href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="X (Twitter) (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a>
-      <a class="" href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.25 8.24-8.25zm-3.06 4.4c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82 0 1.07.78 2.11.89 2.25.11.14 1.54 2.35 3.73 3.3.52.22.93.36 1.25.46.52.17 1 .14 1.37.09.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38-.13-.01-.27-.01-.42-.01z"/></svg></a>
-      <a class="" href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-      </div>
+      <a class="brand" href="/" aria-label="Prolion Ltd home"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mkgf2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="#1B2142"/><path d="M12 30V10h9.2c4.6 0 7.4 2.7 7.4 6.6 0 4-2.9 6.7-7.5 6.7H17v6.7z" fill="url(#mkgf2)"/><path d="M17 18.9h3.6c1.7 0 2.6-.9 2.6-2.3s-.9-2.2-2.6-2.2H17z" fill="#1B2142"/><circle cx="29" cy="29" r="3" fill="url(#mkgf2)"/></svg><span class="bt"><b>Prolion</b><small>Ltd · RC 9642532</small></span></a>
+      <p class="ftabout">Finance, tax, data and technology for Nigerian businesses, and the software we build to run them.</p>
+      <div class="ftsoc"><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67v9h2.67v-9zM7 5.75a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18.5v-4.9c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36h-.04V9.5H10v9h2.67v-4.45c0-1.17.22-2.31 1.68-2.31 1.43 0 1.45 1.34 1.45 2.39v4.37h2.54z"/></svg></a><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.07l-6.7 7.66L21.75 21h-6.17l-4.83-6.31L5.22 21H2.14l7.16-8.19L1.5 3h6.33l4.36 5.77L17.53 3zm-1.08 16.17h1.7L7.63 4.74H5.8l10.65 14.43z"/></svg></a><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm0 1.67a8.25 8.25 0 0 1 8.25 8.24c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24zM8.98 7.07c-.14 0-.38.05-.58.27-.2.22-.76.75-.76 1.82s.78 2.11.89 2.25c.11.14 1.54 2.35 3.73 3.3 1.82.79 2.2.63 2.62.59.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25-.22-.11-1.28-.63-1.48-.7-.2-.07-.34-.11-.49.11-.14.22-.56.7-.69.85-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.76-1.08-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.14.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38h-.42z"/></svg></a><a href="mailto:prolionltd@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
     </div>
-    <div class="ftcol"><h4>Services</h4><ul>
-      <li><a href="/#services">Bookkeeping</a></li><li><a href="/#services">Tax returns</a></li><li><a href="/#services">Management accounts</a></li><li><a href="/#services">Financial modelling</a></li><li><a href="/#services">Data &amp; analytics</a></li>
-    </ul></div>
-    <div class="ftcol"><h4>Products</h4><ul>
-      <li><a href="/products/credotax">CredoTax</a></li>
-      <li><a href="/products/prixum">Prixum</a></li>
-      <li><a href="/products/bankbalance">BankBalance</a></li>
-      <li><a href="/products/finance-flow">Finance Flow</a></li>
-    </ul></div>
-    <div class="ftcol"><h4>Company</h4><ul>
-      <li><a href="/#founder">Founder</a></li><li><a href="/#method">Method</a></li><li><a href="/#contact">Contact</a></li>
-    </ul></div>
-    <div class="ftcol"><h4>Connect</h4><ul>
-      <li><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a></li>
-      <li><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">X · @uk_chike ↗</a></li>
-      <li><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">WhatsApp · +234 806 068 0927 ↗</a></li>
-      <li><a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a></li>
-    </ul></div>
+    <div class="ftcol"><h4>Services</h4><ul><li><a href="/#services">Bookkeeping</a></li><li><a href="/#services">Tax returns</a></li><li><a href="/#services">Management accounts</a></li><li><a href="/#services">Financial modelling</a></li><li><a href="/#services">Data &amp; analytics</a></li></ul></div>
+    <div class="ftcol"><h4>Products</h4><ul><li><a href="/products/credotax">CredoTax</a></li><li><a href="/products/prixum">Prixum</a></li><li><a href="/products/finance-flow">Finance Flow</a></li><li><a href="/products/bankbalance">BankBalance</a></li></ul></div>
+    <div class="ftcol"><h4>Company</h4><ul><li><a href="/#founder">Founder</a></li><li><a href="/#method">Method</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+    <div class="ftcol"><h4>Connect</h4><ul><li><a href="https://www.linkedin.com/in/ukchike/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li><li><a href="https://x.com/uk_chike" target="_blank" rel="noopener noreferrer">X · @uk_chike ↗</a></li><li><a href="https://wa.me/2348060680927" target="_blank" rel="noopener noreferrer">WhatsApp · +234 806 068 0927 ↗</a></li><li><a href="mailto:prolionltd@gmail.com">prolionltd@gmail.com</a></li></ul></div>
   </div>
-  <div class="ftbot">
-    <span>© <span id="yr">2026</span> Prolion Ltd · RC 9642532</span>
-    <span>Built in Lagos · Numbers, compliance, software.</span>
-  </div>
+  <div class="ftbot"><span>© <span id="yr">2026</span> Prolion Ltd · RC 9642532 · Lagos, Nigeria</span><span>Numbers, compliance, software.</span></div>
 </div></footer>
-
-<script src="/assets/site.js" defer></script>
 </body>
 </html>
