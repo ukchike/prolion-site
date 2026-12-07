@@ -198,7 +198,7 @@ def product_card(s, d=0):
     if s == "finance-flow":
         shot = '<div class="shot phones"><img src="/assets/shots/ff-dashboard-dark.webp" alt="" loading="lazy" width="600" height="1298"><img src="/assets/shots/ff-budgets-dark.webp" alt="" loading="lazy" width="600" height="1298"></div>'
     elif s == "bankbalance":
-        shot = f'<div class="shot phones"><div class="mini">{bb_screen(False)}</div></div>'
+        shot = '<div class="shot phones"><img src="/assets/shots/bb-dashboard.webp" alt="" loading="lazy" width="450" height="1000"><img src="/assets/shots/bb-dashboard-dark.webp" alt="" loading="lazy" width="450" height="1000"></div>'
     else:
         shot = f'<div class="shot"><img src="/assets/shots/{p["thumb"]}.webp" alt="" loading="lazy" width="1600" height="1000"></div>'
     ext = f'<a class="ext" href="{p["url"]}" {EXT}>Open the live app ↗</a>' if p["url"] else ""
@@ -511,7 +511,7 @@ def bankbalance():
     html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#19C39A,#FFB547);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
         "BankBalance reads the alerts your banks already send and keeps a running balance for every account, totalled by currency, without ever asking for a bank login, PIN or OTP.",
         '<a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#how" class="btn btn-ghost">How it works</a>',
-        f'<div style="text-align:center"><div class="phone solo"><div class="scr">{bb_screen()}</div></div><span class="preview-tag">Illustrative interface preview · app in development</span></div>')
+        f'<div style="text-align:center"><div class="phone solo"><div class="scr" data-cycle="3400"><img class="on" src="/assets/shots/bb-dashboard.webp" alt="BankBalance dashboard screen" width="450" height="1000"><img src="/assets/shots/bb-accounts.webp" alt="BankBalance accounts screen" width="450" height="1000"><img src="/assets/shots/bb-transactions.webp" alt="BankBalance transactions screen" width="450" height="1000"><img src="/assets/shots/bb-dashboard-dark.webp" alt="BankBalance dark-mode dashboard screen" width="450" height="1000"></div></div><span class="preview-tag">Development build · sample data · screens may change</span></div>')
     html += specs([("Platform", "Android"), ("Status", "In development"), ("Currencies", "NGN, USD &amp; more"), ("Storage", "Local-first")])
     html += f'''<section class="sec"><div class="wrap">
   <div class="shead"><span class="eb">What it does</span><h2>Your true position, without handing over your logins.</h2></div>
@@ -523,6 +523,15 @@ def bankbalance():
     ("eye", "You choose what counts", "Exclude an account from totals or hide it from the dashboard, independently."),
     ("download", "Categories, budgets &amp; export", "Transactions are suggested a category, can feed monthly budgets, and export to CSV."),
   ])}
+</div></section>
+<section class="sec"><div class="wrap">
+  <div class="shead"><span class="eb">The app</span><h2>Inside the current build.</h2><p class="lead">Screens rendered from the app's development code with sample accounts. Layout and wording may change before launch.</p></div>
+  {gallery([
+    ("Dashboard", "Totals per currency, with each included account and its latest reported balance.", '<div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/bb-dashboard.webp" alt="BankBalance dashboard" loading="lazy" width="450" height="1000"></div></div>'),
+    ("Accounts", "Every account with its bank, currency and whether it counts towards totals.", '<div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/bb-accounts.webp" alt="BankBalance accounts list" loading="lazy" width="450" height="1000"></div></div>'),
+    ("Transactions", "Debits and credits picked up from alerts, with suggested categories.", '<div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/bb-transactions.webp" alt="BankBalance transactions" loading="lazy" width="450" height="1000"></div></div>'),
+    ("Dark mode", "The same dashboard in the dark theme.", '<div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/bb-dashboard-dark.webp" alt="BankBalance dashboard in dark mode" loading="lazy" width="450" height="1000"></div></div>'),
+  ], "Development build with sample data, not live balances.")}
 </div></section>
 <section class="sec dark" id="how"><div class="grid-bg"></div><div class="wrap" style="position:relative">
   <div class="shead"><span class="eb">How it works</span><h2>From bank alert to balance.</h2><p class="lead">Balances are the latest reported figures from your alerts, not a live bank connection, and each one keeps its source and timestamp.</p></div>
@@ -540,7 +549,7 @@ def bankbalance():
 # ═════════════ FINANCE FLOW ═════════════
 def finance_flow():
     s = "finance-flow"
-    shots = [("ff-dashboard", "Home"), ("ff-stats", "Stats"), ("ff-transactions", "History"), ("ff-budgets-dark", "Budgets · dark"), ("ff-dashboard-dark", "Home · dark"), ("ff-stats-dark", "Stats · dark"), ("ff-transactions-dark", "History · dark")]
+    shots = [("ff-home", "Home · quick log"), ("ff-stats-breakdown", "Stats · breakdown"), ("ff-budgets", "Budgets"), ("ff-projects", "Projects"), ("ff-project-detail", "Project detail"), ("ff-projects-dark", "Projects · dark"), ("ff-dashboard", "Home"), ("ff-stats", "Stats"), ("ff-transactions", "History"), ("ff-budgets-dark", "Budgets · dark"), ("ff-dashboard-dark", "Home · dark"), ("ff-stats-dark", "Stats · dark"), ("ff-transactions-dark", "History · dark")]
     strip = "".join(f'<figure class="rv" style="--d:{i*.06}s"><div class="phone"><div class="scr"><img src="/assets/shots/{f}.webp" alt="Finance Flow {c} screen" loading="lazy" width="600" height="1298"></div></div><figcaption>{c}</figcaption></figure>' for i, (f, c) in enumerate(shots))
     demos = json.dumps([
         {"t": "5k fuel cash", "o": [["Amount", "₦5,000"], ["Category", "Fuel"], ["Account", "Cash"], ["Type", "Expense"]]},
@@ -599,19 +608,21 @@ def finance_flow():
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <div class="shead"><span class="eb">The app</span><h2>Four screens that do most of the work.</h2><p class="lead">Real screens from the Android app, shown with its built-in sample data.</p></div>
+  <div class="shead"><span class="eb">The app</span><h2>Five screens that do most of the work.</h2><p class="lead">Real screens from the Android app, shown with its built-in sample data.</p></div>
   <div class="gal" data-gal>
     <div class="gal-tabs" role="tablist" aria-label="Finance Flow screens">
       <button class="gal-tab" role="tab" aria-selected="true" aria-controls="fg0"><b>Home</b><span>Total balance, what's left to spend this month with a daily allowance, and one-tap logging for your most-used categories.</span></button>
       <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg1"><b>Stats</b><span>Where the money went by category and sub-category, compared with last month on the same days.</span></button>
       <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg2"><b>History</b><span>Every transaction, searchable and filterable, in a list or a calendar, with receipts, review and bulk edit.</span></button>
       <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg3"><b>Budgets</b><span>Monthly budgets that tell you if you're on pace, ahead of pace or over, and how much you can spend per day.</span></button>
+      <button class="gal-tab" role="tab" aria-selected="false" aria-controls="fg4"><b>Projects</b><span>Ring-fence money for a renovation or an event: budget, funding received, open commitments, linked spending and a pace chart.</span></button>
     </div>
     <div class="gal-view rv-s"><div class="gal-stack">
       <div id="fg0" role="tabpanel" class="on"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-dashboard.webp" alt="Finance Flow home screen" loading="lazy" width="600" height="1298"></div></div></div>
       <div id="fg1" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-stats.webp" alt="Finance Flow stats screen" loading="lazy" width="600" height="1298"></div></div></div>
       <div id="fg2" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-transactions.webp" alt="Finance Flow transaction history" loading="lazy" width="600" height="1298"></div></div></div>
       <div id="fg3" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-budgets-dark.webp" alt="Finance Flow budgets screen in dark mode" loading="lazy" width="600" height="1298"></div></div></div>
+      <div id="fg4" role="tabpanel"><div class="phone solo" style="animation:none"><div class="scr"><img class="on" src="/assets/shots/ff-projects.webp" alt="Finance Flow projects screen" loading="lazy" width="600" height="1298"></div></div></div>
     </div></div>
   </div>
 </div></section>
