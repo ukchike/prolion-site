@@ -512,3 +512,4 @@ h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
   .wbar i{transform:scaleX(1)}
   .prog{display:none}
 }
+.dl-note{flex-basis:100%;margin:.9rem 0 0;font-size:.82rem;color:var(--mut,#667085);line-height:1.5}.dl-note a{color:inherit;text-decoration:underline}

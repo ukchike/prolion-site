@@ -97,7 +97,7 @@ PRODUCTS = {
      tag="Your money, every account, one view.",
      blurb="A full personal and small-business money manager for Android: one-line quick add, budgets that pace your spending, projects, widgets and statement import.",
      thumb=None),
- "bankbalance": dict(name="BankBalance", g="Bb", gc="g-bankbal", st="build", stl="Android · In development", url=None,
+ "bankbalance": dict(name="BankBalance", g="Bb", gc="g-bankbal", st="build", stl="Android · Early access", url=None,
      tag="Every bank balance, on one screen.",
      blurb="Reads the alerts your banks already send and totals your balances by currency, without ever asking for a bank login, PIN or OTP.",
      thumb=None),
@@ -510,9 +510,9 @@ def bankbalance():
     html += header("products")
     html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#19C39A,#FFB547);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
         "BankBalance reads the alerts your banks already send and keeps a running balance for every account, totalled by currency, without ever asking for a bank login, PIN or OTP.",
-        '<a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#how" class="btn btn-ghost">How it works</a>',
+        '<a href="https://github.com/ukchike/Bankbalance/releases/latest/download/bankbalance-release.apk" class="btn btn-sig" rel="noopener">Download early build (APK) <span class="arr">↓</span></a><a href="#how" class="btn btn-ghost">How it works</a><p class="dl-note">Android 8+ early-access build, about 11 MB · In development, so expect changes · <a href="/#contact">Get notified at launch</a></p>',
         f'<div style="text-align:center"><div class="phone solo"><div class="scr" data-cycle="3400"><img class="on" src="/assets/shots/bb-dashboard.webp" alt="BankBalance dashboard screen" width="450" height="1000"><img src="/assets/shots/bb-accounts.webp" alt="BankBalance accounts screen" width="450" height="1000"><img src="/assets/shots/bb-transactions.webp" alt="BankBalance transactions screen" width="450" height="1000"><img src="/assets/shots/bb-dashboard-dark.webp" alt="BankBalance dark-mode dashboard screen" width="450" height="1000"></div></div><span class="preview-tag">Development build · sample data · screens may change</span></div>')
-    html += specs([("Platform", "Android"), ("Status", "In development"), ("Currencies", "NGN, USD &amp; more"), ("Storage", "Local-first")])
+    html += specs([("Platform", "Android"), ("Status", "Early access"), ("Currencies", "NGN, USD &amp; more"), ("Storage", "Local-first")])
     html += f'''<section class="sec"><div class="wrap">
   <div class="shead"><span class="eb">What it does</span><h2>Your true position, without handing over your logins.</h2></div>
   {feats([
@@ -571,7 +571,7 @@ def finance_flow():
         li = "".join(f"<li><b>{a}</b>{b}</li>" for a, b in items)
         return f'<div class="ffg rv"><div class="hd"><span class="ic">{ico(icon)}</span><div><span>{kicker}</span><h3>{title}</h3></div></div><ul>{li}</ul></div>'
     faq = [
-        ("When can I get Finance Flow?", "Finance Flow is being prepared for release on Google Play. Use the form on our homepage to be told when it's available."),
+        ("How do I install Finance Flow?", "Download the APK from this page and open it on your Android phone. Android will ask you to allow installs from your browser once. A Google Play listing is coming; until then the direct download is the way to get it."),
         ("Does it need my bank login?", "No. Finance Flow never asks for bank logins, PINs or OTPs. You enter transactions yourself, import a statement file, or, in the Full build, let it read the bank alerts already on your phone."),
         ("Where is my data stored?", "On your phone. Finance Flow works offline and keeps your records locally. You can export a backup file at any time and restore it later; restores merge records without creating duplicates."),
         ("What's the difference between the Standard and Full builds?", "Standard never asks for notification access. Full adds Bank Alerts, the Wi-Fi desktop editor and the optional AI assistant, which need extra permissions. You choose the one you're comfortable with."),
@@ -588,7 +588,7 @@ def finance_flow():
     html += header("products")
     html += p_hero(s, "Your money, every account, <span style=\"background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent\">one view.</span>",
         "Finance Flow is a complete money manager for Android, for your personal finances or a small business. Log a transaction in one line, see what's left to spend today, and keep every account, budget and project in one place, all on your phone.",
-        '<a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#tour" class="btn btn-ghost">Take the tour</a>',
+        '<a href="https://github.com/ukchike/FinanceFlow/releases/latest/download/FinanceFlow.apk" class="btn btn-sig" rel="noopener">Download for Android (APK) <span class="arr">↓</span></a><a href="#tour" class="btn btn-ghost">Take the tour</a><p class="dl-note">Android 5+ · direct download, about 31 MB · <a href="https://github.com/ukchike/FinanceFlow/releases/latest/download/FinanceFlow-Full.apk" rel="noopener">Full edition (41 MB)</a> adds bank alerts, desktop editor and AI assistant · Coming to Google Play</p>',
         '''<div class="phones-hero">
           <div class="phone back"><div class="scr" data-cycle="3600"><img class="on" src="/assets/shots/ff-budgets-dark.webp" alt="" width="600" height="1298"><img src="/assets/shots/ff-stats-dark.webp" alt="" width="600" height="1298"></div></div>
           <div class="phone front"><div class="scr" data-cycle="3200"><img class="on" src="/assets/shots/ff-dashboard-dark.webp" alt="Finance Flow home screen" width="600" height="1298"><img src="/assets/shots/ff-dashboard.webp" alt="" width="600" height="1298"><img src="/assets/shots/ff-transactions.webp" alt="" width="600" height="1298"></div></div>
@@ -673,8 +673,8 @@ def finance_flow():
     html += tail_sections(s, "For anyone who wants to know where the money goes.",
         "Finance Flow is built by Prolion Ltd. It started as the tool we wanted for our own money: fast enough to keep up with, detailed enough for a small business.",
         ["Individuals managing personal finances and savings goals", "Sole traders and small businesses tracking cash and projects", "Households running a budget across several accounts", "Anyone moving off a spreadsheet onto their phone", "People who won't give a money app their bank login"],
-        "Finance Flow is being prepared for release on Google Play. Use the form on our homepage to hear when it's available.")
-    html += cta("Be first to get Finance Flow.", '<a href="/#contact" class="btn btn-sig">Get notified at launch <span class="arr">→</span></a><a href="#tour" class="btn btn-ghost">Back to the tour</a>')
+        "Finance Flow is available now as a direct Android download and is coming to Google Play.")
+    html += cta("Get Finance Flow today.", '<a href="https://github.com/ukchike/FinanceFlow/releases/latest/download/FinanceFlow.apk" class="btn btn-sig" rel="noopener">Download for Android (APK) <span class="arr">↓</span></a><a href="#tour" class="btn btn-ghost">Back to the tour</a>')
     html += footer()
     write("products/finance-flow.html", html)
 
