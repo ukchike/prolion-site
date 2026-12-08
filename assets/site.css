@@ -502,7 +502,8 @@ h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
   .kpis .kpi:last-child{display:none}
   .ob{display:none}
   .hstats{gap:1.6rem}
-  .pc .shot{height:210px}
+  .pc .shot:not(.phones){height:auto;aspect-ratio:16/10;background:var(--surface)}
+  .pc .shot:not(.phones) > img{height:auto;object-fit:contain}
   .phones-hero .phone.front{margin-right:3rem;width:250px}
   .phones-hero .phone.back{right:1rem;width:180px}
 }
