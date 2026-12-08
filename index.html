@@ -363,6 +363,7 @@ h2{font-size:var(--h2)}
 }
 @media(max-width:620px){
   :root{--spine:1.1rem}
+  body{font-size:1.02rem}
   .entry .spine,.folio,.hero::after{display:none}
   .hfacts{grid-template-columns:1fr 1fr;gap:1.4rem;width:100%}
   .postings{grid-template-columns:1fr}
@@ -371,9 +372,26 @@ h2{font-size:var(--h2)}
   .apps,.frm{grid-template-columns:1fr}
   .ftgrid{grid-template-columns:1fr}
   .acct-row{grid-template-columns:1fr;grid-template-areas:"code" "title" "desc";gap:.35rem}
+  .acct-row p{font-size:1rem}
+  .lead{font-size:1.06rem;max-width:none}
   .j-cols{display:none}
-  .j-line{grid-template-columns:1fr auto}
+  .j-line{grid-template-columns:1fr auto;padding-block:.85rem;font-size:1.02rem}
   .j-line .cr{display:none}
+  .j-line .acct i{font-size:.8rem}
+  .j-line .dr{font-size:.92rem}
+  .j-total{padding-block:1.15rem}
+  .j-total .bl{font-size:1.14rem}
+  .j-total .bv{font-size:.88rem}
+  .j-foot{font-size:.74rem}
+  .app{padding:1.3rem}
+  .app .tag{font-size:1.2rem}
+  .app p{font-size:.98rem;max-width:none}
+  .app .feat li{font-size:.95rem}
+  .app .vl{font-size:.85rem}
+  .ticker li{font-size:.85rem}
+  .f-card .qt{font-size:1.5rem}
+  .f-pts b{font-size:1.08rem}
+  .f-pts p{font-size:.96rem}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
