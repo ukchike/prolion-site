@@ -416,7 +416,7 @@ def credotax():
     html = head("CredoTax — NTA 2025 tax compliance · Prolion Ltd",
                 "CredoTax shows Nigerian businesses which taxes apply under the Nigeria Tax Act 2025, what they owe, and where penalty exposure is building. Free compliance profile, free PAYE calculator and tax guide.", "/products/credotax")
     html += header("products")
-    html += p_hero(s, "Know what you owe, <span class=\"grad-t\" style=\"background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent\">before the NRS asks.</span>",
+    html += p_hero(s, "Know what you owe, <span class=\"grad-t\" style=\"background:linear-gradient(120deg,#E7C468,#B98F2E);-webkit-background-clip:text;background-clip:text;color:transparent\">before the NRS asks.</span>",
         "Under the Nigeria Tax Act 2025 many small companies now pay far less than they fear, and many don't know it yet. CredoTax shows exactly which taxes apply to you, what you owe, and where penalties are quietly building.",
         f'<a href="{p["url"]}" class="btn btn-sig" {EXT}>Get a free compliance profile <span class="arr">↗</span></a><a href="#screens" class="btn btn-ghost">See it in action</a>',
         f'<div class="tilt">{frame("credotax-home", "credotax-7c7n.vercel.app", "CredoTax home page with a sample penalty exposure summary", eager=True)}</div>')
@@ -460,7 +460,7 @@ def prixum():
     html = head("Prixum — bank statements to financial statements · Prolion Ltd",
                 "Prixum reads Nigerian bank statements and builds IFRS-aligned financial statements: P&L, balance sheet, cash flow and trial balance, plus invoicing, budgets, tax workbooks and an assistant that answers from your own books.", "/products/prixum")
     html += header("products")
-    html += p_hero(s, "Turn bank statements into <span style=\"background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent\">real financial statements.</span>",
+    html += p_hero(s, "Turn bank statements into <span style=\"background:linear-gradient(120deg,#3FD9BE,#0E6B5C);-webkit-background-clip:text;background-clip:text;color:transparent\">real financial statements.</span>",
         "Prixum reads your bank statements and builds IFRS-aligned financial statements you can take to the bank, to investors or to your auditor. Built by accountants, powered by AI. Formerly NEXUS.",
         f'<a href="{p["url"]}" class="btn btn-sig" {EXT}>Get started free <span class="arr">↗</span></a><a href="#screens" class="btn btn-ghost">See the product</a>',
         f'<div class="tilt">{frame("prixum-dashboard", "nexus-app-ivory-eta.vercel.app", "The Prixum dashboard with cash, income, expense and net profit", 1560, 1000, eager=True)}</div>')
@@ -508,7 +508,7 @@ def bankbalance():
     html = head("BankBalance — every bank balance on one screen · Prolion Ltd",
                 "BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage.", "/products/bankbalance")
     html += header("products")
-    html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#6E9B74,#D9A04A);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
+    html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#6FA0F2,#1C4FB0);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
         "BankBalance reads the alerts your banks already send and keeps a running balance for every account, totalled by currency, without ever asking for a bank login, PIN or OTP.",
         '<a href="https://github.com/ukchike/Bankbalance/releases/latest/download/bankbalance-release.apk" class="btn btn-sig" rel="noopener">Download early build (APK) <span class="arr">↓</span></a><a href="#how" class="btn btn-ghost">How it works</a><p class="dl-note">Android 8+ early-access build, about 11 MB · In development, so expect changes · <a href="/#contact">Get notified at launch</a></p>',
         f'<div style="text-align:center"><div class="phone solo"><div class="scr" data-cycle="3400"><img class="on" src="/assets/shots/bb-dashboard.webp" alt="BankBalance dashboard screen" width="450" height="1000"><img src="/assets/shots/bb-accounts.webp" alt="BankBalance accounts screen" width="450" height="1000"><img src="/assets/shots/bb-transactions.webp" alt="BankBalance transactions screen" width="450" height="1000"><img src="/assets/shots/bb-dashboard-dark.webp" alt="BankBalance dark-mode dashboard screen" width="450" height="1000"></div></div><span class="preview-tag">Development build · sample data · screens may change</span></div>')
@@ -586,7 +586,7 @@ def finance_flow():
     html = head("Finance Flow — money manager for Android · Prolion Ltd",
                 "Finance Flow is an Android money manager for individuals and small businesses: one-line quick add, budgets that pace your spending, projects, home-screen widgets, statement import, bank alerts, PIN lock and offline backups.", "/products/finance-flow", extra)
     html += header("products")
-    html += p_hero(s, "Your money, every account, <span style=\"background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent\">one view.</span>",
+    html += p_hero(s, "Your money, every account, <span style=\"background:linear-gradient(120deg,#5FD3A0,#126B52);-webkit-background-clip:text;background-clip:text;color:transparent\">one view.</span>",
         "Finance Flow is a complete money manager for Android, for your personal finances or a small business. Log a transaction in one line, see what's left to spend today, and keep every account, budget and project in one place, all on your phone.",
         '<a href="https://github.com/ukchike/FinanceFlow/releases/latest/download/FinanceFlow.apk" class="btn btn-sig" rel="noopener">Download for Android (APK) <span class="arr">↓</span></a><a href="#tour" class="btn btn-ghost">Take the tour</a><p class="dl-note">Android 5+ · direct download, about 31 MB · <a href="https://github.com/ukchike/FinanceFlow/releases/latest/download/FinanceFlow-Full.apk" rel="noopener">Full edition (41 MB)</a> adds bank alerts, desktop editor and AI assistant · Coming to Google Play</p>',
         '''<div class="phones-hero">
