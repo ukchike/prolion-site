@@ -226,6 +226,13 @@ h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
 .g-bankbal{background:linear-gradient(135deg,#1A4FCB,#6F97E0)}
 .g-ff{background:linear-gradient(135deg,#126B52,#5FD3A0)}
 
+/* Each product page takes on its own real brand color (from its screenshot, or its app icon
+   for the Android apps) wherever the site uses --signal/--amber: buttons, glows, icon accents. */
+body.theme-credotax{--signal:#C9A233;--signal-ink:#8A6D1D;--amber:#E7C468}
+body.theme-prixum{--signal:#158B7F;--signal-ink:#0E6B5C;--amber:#3FD9BE}
+body.theme-bankbalance{--signal:#1A4FCB;--signal-ink:#15409E;--amber:#6F97E0}
+body.theme-finance-flow{--signal:#126B52;--signal-ink:#0C5540;--amber:#5FD3A0}
+
 .f-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
 .f-card{position:relative;background:var(--night);color:var(--t-inv);border-radius:var(--r-lg);padding:clamp(2rem,4vw,3rem);overflow:hidden}
 .f-card .glow{width:26rem;height:26rem;top:-12rem;right:-10rem;opacity:.35}
