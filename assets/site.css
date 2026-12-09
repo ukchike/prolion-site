@@ -221,10 +221,10 @@ h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
 .stat.build{background:rgba(63,98,116,.1);color:#3443c9}
 .dark .stat.live{background:rgba(110,155,116,.16);color:#A9D3AD}
 .dark .stat.build{background:rgba(63,98,116,.22);color:#c0c7ff}
-.g-credo{background:linear-gradient(135deg,#2A3BD6,#3F6274)}
-.g-prixum{background:linear-gradient(135deg,#1d2340,#3a4268)}
-.g-bankbal{background:linear-gradient(135deg,#4F7D57,#6E9B74)}
-.g-ff{background:var(--grad)}
+.g-credo{background:linear-gradient(135deg,#102033,#C9A233)}
+.g-prixum{background:linear-gradient(135deg,#0C1F2B,#158B7F)}
+.g-bankbal{background:linear-gradient(135deg,#1A4FCB,#6F97E0)}
+.g-ff{background:linear-gradient(135deg,#126B52,#5FD3A0)}
 
 .f-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
 .f-card{position:relative;background:var(--night);color:var(--t-inv);border-radius:var(--r-lg);padding:clamp(2rem,4vw,3rem);overflow:hidden}
