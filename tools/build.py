@@ -104,7 +104,8 @@ PRODUCTS = {
 }
 ORDER = ["credotax", "prixum", "finance-flow", "bankbalance"]
 
-def head(title, desc, path, extra=""):
+def head(title, desc, path, extra="", cls=""):
+    bodycls = f' class="{cls}"' if cls else ""
     return f'''<!DOCTYPE html>
 <html lang="en" class="no-js">
 <head>
@@ -132,7 +133,7 @@ def head(title, desc, path, extra=""):
 <link rel="stylesheet" href="/assets/site.css" />{extra}
 <script src="/assets/site.js" defer></script>
 </head>
-<body>
+<body{bodycls}>
 <a class="skip" href="#main">Skip to content</a>
 <div class="prog" aria-hidden="true"></div>
 '''
@@ -414,7 +415,7 @@ def home():
 def credotax():
     p = PRODUCTS["credotax"]; s = "credotax"
     html = head("CredoTax — NTA 2025 tax compliance · Prolion Ltd",
-                "CredoTax shows Nigerian businesses which taxes apply under the Nigeria Tax Act 2025, what they owe, and where penalty exposure is building. Free compliance profile, free PAYE calculator and tax guide.", "/products/credotax")
+                "CredoTax shows Nigerian businesses which taxes apply under the Nigeria Tax Act 2025, what they owe, and where penalty exposure is building. Free compliance profile, free PAYE calculator and tax guide.", "/products/credotax", cls="theme-credotax")
     html += header("products")
     html += p_hero(s, "Know what you owe, <span class=\"grad-t\" style=\"background:linear-gradient(120deg,#E7C468,#B98F2E);-webkit-background-clip:text;background-clip:text;color:transparent\">before the NRS asks.</span>",
         "Under the Nigeria Tax Act 2025 many small companies now pay far less than they fear, and many don't know it yet. CredoTax shows exactly which taxes apply to you, what you owe, and where penalties are quietly building.",
@@ -458,7 +459,7 @@ def credotax():
 def prixum():
     p = PRODUCTS["prixum"]; s = "prixum"
     html = head("Prixum — bank statements to financial statements · Prolion Ltd",
-                "Prixum reads Nigerian bank statements and builds IFRS-aligned financial statements: P&L, balance sheet, cash flow and trial balance, plus invoicing, budgets, tax workbooks and an assistant that answers from your own books.", "/products/prixum")
+                "Prixum reads Nigerian bank statements and builds IFRS-aligned financial statements: P&L, balance sheet, cash flow and trial balance, plus invoicing, budgets, tax workbooks and an assistant that answers from your own books.", "/products/prixum", cls="theme-prixum")
     html += header("products")
     html += p_hero(s, "Turn bank statements into <span style=\"background:linear-gradient(120deg,#3FD9BE,#0E6B5C);-webkit-background-clip:text;background-clip:text;color:transparent\">real financial statements.</span>",
         "Prixum reads your bank statements and builds IFRS-aligned financial statements you can take to the bank, to investors or to your auditor. Built by accountants, powered by AI. Formerly NEXUS.",
@@ -506,7 +507,7 @@ def prixum():
 def bankbalance():
     s = "bankbalance"
     html = head("BankBalance — every bank balance on one screen · Prolion Ltd",
-                "BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage.", "/products/bankbalance")
+                "BankBalance is an Android app in development that reads your bank alerts and totals balances by currency across every account you hold. No bank logins, PINs or OTPs collected; local-first storage.", "/products/bankbalance", cls="theme-bankbalance")
     html += header("products")
     html += p_hero(s, "Every bank balance, <span style=\"background:linear-gradient(120deg,#6FA0F2,#1C4FB0);-webkit-background-clip:text;background-clip:text;color:transparent\">on one screen.</span>",
         "BankBalance reads the alerts your banks already send and keeps a running balance for every account, totalled by currency, without ever asking for a bank login, PIN or OTP.",
@@ -584,7 +585,7 @@ def finance_flow():
     app_ld = json.dumps({"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Finance Flow", "operatingSystem": "Android", "applicationCategory": "FinanceApplication", "publisher": {"@type": "Organization", "name": "Prolion Ltd"}, "description": "A personal and small-business money manager for Android: quick add, budgets, projects, widgets, statement import and backups."})
     extra = f'\n<script type="application/ld+json">{app_ld}</script>\n<script type="application/ld+json">{faq_ld}</script>'
     html = head("Finance Flow — money manager for Android · Prolion Ltd",
-                "Finance Flow is an Android money manager for individuals and small businesses: one-line quick add, budgets that pace your spending, projects, home-screen widgets, statement import, bank alerts, PIN lock and offline backups.", "/products/finance-flow", extra)
+                "Finance Flow is an Android money manager for individuals and small businesses: one-line quick add, budgets that pace your spending, projects, home-screen widgets, statement import, bank alerts, PIN lock and offline backups.", "/products/finance-flow", extra, cls="theme-finance-flow")
     html += header("products")
     html += p_hero(s, "Your money, every account, <span style=\"background:linear-gradient(120deg,#5FD3A0,#126B52);-webkit-background-clip:text;background-clip:text;color:transparent\">one view.</span>",
         "Finance Flow is a complete money manager for Android, for your personal finances or a small business. Log a transaction in one line, see what's left to spend today, and keep every account, budget and project in one place, all on your phone.",
